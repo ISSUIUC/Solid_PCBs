@@ -1181,6 +1181,379 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_ARM_JTAG_SWD_10"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -2.54 16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "Conn_ARM_JTAG_SWD_10"
+				(at -2.54 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf"
+				(at -8.89 -31.75 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Cortex Debug Connector ARM SWD JTAG"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "PinHeader?2x05?P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_ARM_JTAG_SWD_10_0_1"
+				(rectangle
+					(start -10.16 12.7)
+					(end 10.16 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -2.794 -12.7)
+					(end -2.286 -11.684)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.254 12.7)
+					(end 0.254 11.684)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.254 -12.7)
+					(end 0.254 -11.684)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 9.144 2.286)
+					(end 10.16 2.794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 7.874)
+					(end 9.144 7.366)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -0.254)
+					(end 9.144 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -2.794)
+					(end 9.144 -2.286)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_ARM_JTAG_SWD_10_1_1"
+				(rectangle
+					(start 9.144 -5.334)
+					(end 10.16 -4.826)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 15.24 270)
+					(length 2.54)
+					(name "VTref"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name "SWDIO/TMS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "SWCLK/TCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "SWO/TDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -10.16 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "KEY"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 -5.08 180)
+					(length 2.54)
+					(name "NC/TDI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -15.24 90)
+					(length 2.54)
+					(name "GNDDetect"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 12.7 7.62 180)
+					(length 2.54)
+					(name "~{RESET}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Screw_Terminal_01x02"
 			(pin_names
 				(offset 1.016)
@@ -2940,6 +3313,318 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LED:LTST-C235KGKRKT"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at -5.08 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LTST-C235KGKRKT"
+				(at 0 -5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "LED_SMD:LED_LiteOn_LTST-C235KGKRKT"
+				(at 0.762 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS22-2009-0219/LTST-C235KGKRKT.pdf"
+				(at 0.762 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "LED dual red/green, 4-pin, down-facing"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode bicolor down-facing reverse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*LTST*C235K*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LTST-C235KGKRKT_0_0"
+				(text "R"
+					(at -2.54 1.27 0)
+					(effects
+						(font
+							(size 1.2954 1.2954)
+						)
+					)
+				)
+				(text "G"
+					(at -2.54 -1.27 0)
+					(effects
+						(font
+							(size 1.2954 1.2954)
+						)
+					)
+				)
+			)
+			(symbol "LTST-C235KGKRKT_0_1"
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy 2.032 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy 2.032 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 3.81) (xy -1.27 1.27) (xy 1.27 2.54) (xy -1.27 3.81)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 -3.81) (xy 1.27 -2.54) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 5.08)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 5.08) (xy 2.794 6.604) (xy 2.032 6.604) (xy 2.794 6.604) (xy 2.794 5.842)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.81) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 -3.81)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 3.81) (xy 4.064 5.334) (xy 3.302 5.334) (xy 4.064 5.334) (xy 4.064 4.572)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 1.905 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 1.905 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LTST-C235KGKRKT_1_1"
+				(pin input line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "K2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "K1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -11002,6 +11687,16 @@
 	)
 	(wire
 		(pts
+			(xy 486.41 69.85) (xy 486.41 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07705536-bcf2-4e54-8297-05fe48fddf4d")
+	)
+	(wire
+		(pts
 			(xy 62.23 229.87) (xy 62.23 232.41)
 		)
 		(stroke
@@ -11019,6 +11714,16 @@
 			(type default)
 		)
 		(uuid "08a47675-217a-4bba-9088-a8f4397b4ead")
+	)
+	(wire
+		(pts
+			(xy 504.19 44.45) (xy 504.19 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08fb9d3e-f348-4ae6-9a74-e9cbd5a56086")
 	)
 	(wire
 		(pts
@@ -11042,13 +11747,23 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 43.18) (xy 52.07 43.18)
+			(xy 39.37 43.18) (xy 62.23 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0a2a0874-f4a3-4c8a-88ec-c624d985a048")
+	)
+	(wire
+		(pts
+			(xy 502.92 100.33) (xy 508 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ab8df56-2237-4cb3-ac0b-cb59100b7273")
 	)
 	(wire
 		(pts
@@ -11182,16 +11897,6 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 45.72) (xy 58.42 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "142cad06-1093-42dd-9ed7-2f5b14464d25")
-	)
-	(wire
-		(pts
 			(xy 285.75 72.39) (xy 288.29 72.39)
 		)
 		(stroke
@@ -11239,6 +11944,16 @@
 			(type default)
 		)
 		(uuid "17300465-7441-4f63-be68-52e491a2666d")
+	)
+	(wire
+		(pts
+			(xy 491.49 30.48) (xy 491.49 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17ddcc27-2321-400f-9f48-fc614a0ce5d8")
 	)
 	(wire
 		(pts
@@ -11322,16 +12037,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 242.57) (xy 59.69 242.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c348e8f-febb-42d8-8310-1ea06402e938")
-	)
-	(wire
-		(pts
 			(xy 71.12 195.58) (xy 80.01 195.58)
 		)
 		(stroke
@@ -11349,16 +12054,6 @@
 			(type default)
 		)
 		(uuid "200a67fc-283e-4173-898a-4f3405224453")
-	)
-	(wire
-		(pts
-			(xy 46.99 290.83) (xy 55.88 290.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21ae07c8-3f4c-4e81-9de6-134ef181d660")
 	)
 	(wire
 		(pts
@@ -11512,6 +12207,26 @@
 	)
 	(wire
 		(pts
+			(xy 444.5 95.25) (xy 480.06 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2840a129-c5a4-4274-a1a6-426d5ccf97fe")
+	)
+	(wire
+		(pts
+			(xy 488.95 68.58) (xy 488.95 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28513ba9-2b08-4d7a-b06f-7e8948a7fa07")
+	)
+	(wire
+		(pts
 			(xy 93.98 91.44) (xy 102.87 91.44)
 		)
 		(stroke
@@ -11522,13 +12237,23 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 288.29) (xy 49.53 288.29)
+			(xy 36.83 288.29) (xy 59.69 288.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "29fef52d-755a-480d-9111-29fd0582f1c6")
+	)
+	(wire
+		(pts
+			(xy 494.03 69.85) (xy 491.49 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a221dbe-f819-43d0-a1dc-cb19f378da17")
 	)
 	(wire
 		(pts
@@ -11539,6 +12264,26 @@
 			(type default)
 		)
 		(uuid "2ac96470-0c00-4071-814e-b8a1a41a10cd")
+	)
+	(wire
+		(pts
+			(xy 408.94 36.83) (xy 408.94 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b0f51b2-06fc-4aee-a924-51731db4521a")
+	)
+	(wire
+		(pts
+			(xy 408.94 30.48) (xy 491.49 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b18a9ce-82b4-45d1-b30c-574505b77cdd")
 	)
 	(wire
 		(pts
@@ -11642,7 +12387,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 138.43) (xy 43.18 138.43)
+			(xy 38.1 138.43) (xy 57.15 138.43)
 		)
 		(stroke
 			(width 0)
@@ -11739,16 +12484,6 @@
 			(type default)
 		)
 		(uuid "380ad5a4-fab2-43f6-a3e2-daa149e17f9b")
-	)
-	(wire
-		(pts
-			(xy 48.26 138.43) (xy 57.15 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38593093-246c-4807-8950-2e30af1ab297")
 	)
 	(wire
 		(pts
@@ -11882,16 +12617,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 43.18) (xy 62.23 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4120a717-3d58-4206-9003-1997c3216d8e")
-	)
-	(wire
-		(pts
 			(xy 55.88 187.96) (xy 55.88 193.04)
 		)
 		(stroke
@@ -11962,7 +12687,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 90.17) (xy 50.8 90.17)
+			(xy 38.1 90.17) (xy 60.96 90.17)
 		)
 		(stroke
 			(width 0)
@@ -12452,7 +13177,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 242.57) (xy 49.53 242.57)
+			(xy 36.83 242.57) (xy 59.69 242.57)
 		)
 		(stroke
 			(width 0)
@@ -12462,13 +13187,23 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 187.96) (xy 41.91 187.96)
+			(xy 36.83 187.96) (xy 55.88 187.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "659624ed-7938-446f-bc54-02e337c41581")
+	)
+	(wire
+		(pts
+			(xy 520.7 52.07) (xy 520.7 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66285738-1459-4cc4-b0ba-03f5054a572c")
 	)
 	(wire
 		(pts
@@ -12519,6 +13254,16 @@
 			(type default)
 		)
 		(uuid "6a8d99b9-84de-40db-8b8a-070ba2e77b0e")
+	)
+	(wire
+		(pts
+			(xy 344.17 46.99) (xy 347.98 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bb5845f-0912-4a38-ac2f-64129efc97a8")
 	)
 	(wire
 		(pts
@@ -12652,13 +13397,23 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 290.83) (xy 41.91 290.83)
+			(xy 36.83 290.83) (xy 55.88 290.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "73b23378-0ce6-4c4e-9153-670a44392a01")
+	)
+	(wire
+		(pts
+			(xy 504.19 26.67) (xy 344.17 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73bfc773-c587-407e-be70-23a2516a0314")
 	)
 	(wire
 		(pts
@@ -12669,6 +13424,16 @@
 			(type default)
 		)
 		(uuid "753f3440-beb2-47ba-ae49-ef119bf8d297")
+	)
+	(wire
+		(pts
+			(xy 504.19 52.07) (xy 520.7 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75dada26-1275-4a45-8ed4-ac873bad5363")
 	)
 	(wire
 		(pts
@@ -12732,16 +13497,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 187.96) (xy 55.88 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "789f8ea1-7228-49f6-bdbc-cf08d983b8d0")
-	)
-	(wire
-		(pts
 			(xy 265.43 186.69) (xy 265.43 184.15)
 		)
 		(stroke
@@ -12769,16 +13524,6 @@
 			(type default)
 		)
 		(uuid "7a1084e0-0cd3-4297-93b0-473b924f9509")
-	)
-	(wire
-		(pts
-			(xy 53.34 337.82) (xy 58.42 337.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a6e6c36-d676-481c-9041-0a745f2326b5")
 	)
 	(wire
 		(pts
@@ -12822,7 +13567,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 135.89) (xy 50.8 135.89)
+			(xy 38.1 135.89) (xy 60.96 135.89)
 		)
 		(stroke
 			(width 0)
@@ -12912,7 +13657,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 337.82) (xy 48.26 337.82)
+			(xy 35.56 337.82) (xy 58.42 337.82)
 		)
 		(stroke
 			(width 0)
@@ -12922,7 +13667,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 245.11) (xy 41.91 245.11)
+			(xy 36.83 245.11) (xy 55.88 245.11)
 		)
 		(stroke
 			(width 0)
@@ -12962,13 +13707,33 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 92.71) (xy 43.18 92.71)
+			(xy 38.1 92.71) (xy 57.15 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "87e4053e-6080-4619-b25c-bbc7de4c141a")
+	)
+	(wire
+		(pts
+			(xy 495.3 96.52) (xy 495.3 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8833e579-ffed-4513-94f3-9b34214cc3ba")
+	)
+	(wire
+		(pts
+			(xy 344.17 26.67) (xy 344.17 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88d45c29-2035-4a67-8653-45894907e017")
 	)
 	(wire
 		(pts
@@ -13079,16 +13844,6 @@
 			(type default)
 		)
 		(uuid "8c678a5c-7d75-4088-bc4a-07d36a0ebe2a")
-	)
-	(wire
-		(pts
-			(xy 45.72 340.36) (xy 54.61 340.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c7a2829-b0c7-40a0-8a32-8436ec6868b1")
 	)
 	(wire
 		(pts
@@ -13382,16 +14137,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 288.29) (xy 59.69 288.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e864cce-704f-4aeb-835c-c436047798b0")
-	)
-	(wire
-		(pts
 			(xy 166.37 107.95) (xy 177.8 107.95)
 		)
 		(stroke
@@ -13542,16 +14287,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 391.16) (xy 58.42 391.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a658efa0-d4b7-4198-b6cf-c1c686c24727")
-	)
-	(wire
-		(pts
 			(xy 165.1 245.11) (xy 175.26 245.11)
 		)
 		(stroke
@@ -13579,16 +14314,6 @@
 			(type default)
 		)
 		(uuid "a6bb153e-1f14-4278-8b14-4f2116b5028a")
-	)
-	(wire
-		(pts
-			(xy 46.99 245.11) (xy 55.88 245.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6fb428a-8153-4bb9-bffe-a6dd65207cf6")
 	)
 	(wire
 		(pts
@@ -13632,6 +14357,16 @@
 	)
 	(wire
 		(pts
+			(xy 486.41 68.58) (xy 488.95 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8c0d62d-3f5c-4065-96ee-6c6a60d58e62")
+	)
+	(wire
+		(pts
 			(xy 69.85 347.98) (xy 69.85 350.52)
 		)
 		(stroke
@@ -13639,6 +14374,16 @@
 			(type default)
 		)
 		(uuid "a98e947a-e11d-400c-a570-f9f965e9d142")
+	)
+	(wire
+		(pts
+			(xy 520.7 80.01) (xy 444.5 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab434385-af5c-486c-ba4e-55f0793fe0ed")
 	)
 	(wire
 		(pts
@@ -13752,16 +14497,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 185.42) (xy 59.69 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b156e3b4-de6a-454a-94e2-d8fc42a2d66c")
-	)
-	(wire
-		(pts
 			(xy 444.5 161.29) (xy 447.04 161.29)
 		)
 		(stroke
@@ -13792,7 +14527,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 391.16) (xy 48.26 391.16)
+			(xy 35.56 391.16) (xy 58.42 391.16)
 		)
 		(stroke
 			(width 0)
@@ -13812,7 +14547,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 45.72) (xy 44.45 45.72)
+			(xy 39.37 45.72) (xy 58.42 45.72)
 		)
 		(stroke
 			(width 0)
@@ -13832,13 +14567,13 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 92.71) (xy 57.15 92.71)
+			(xy 480.06 95.25) (xy 480.06 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b81e3f86-096f-42a1-b9f2-d01127bca880")
+		(uuid "b879e500-948e-4bf6-b6ea-5f80842ff928")
 	)
 	(wire
 		(pts
@@ -14152,16 +14887,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 393.7) (xy 54.61 393.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4445410-44e6-4668-ade4-c6614cdfb646")
-	)
-	(wire
-		(pts
 			(xy 212.09 96.52) (xy 224.79 96.52)
 		)
 		(stroke
@@ -14332,6 +15057,16 @@
 	)
 	(wire
 		(pts
+			(xy 523.24 82.55) (xy 444.5 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfd0c762-fe83-4c9a-b211-63dc1eb5361b")
+	)
+	(wire
+		(pts
 			(xy 80.01 298.45) (xy 80.01 304.8)
 		)
 		(stroke
@@ -14392,7 +15127,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 185.42) (xy 49.53 185.42)
+			(xy 36.83 185.42) (xy 59.69 185.42)
 		)
 		(stroke
 			(width 0)
@@ -14419,16 +15154,6 @@
 			(type default)
 		)
 		(uuid "d3cae523-f0a3-46ce-a69b-2ef24e9b87bb")
-	)
-	(wire
-		(pts
-			(xy 55.88 135.89) (xy 60.96 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4c1cf78-a9ef-404b-bdab-f2aba99969d8")
 	)
 	(wire
 		(pts
@@ -14512,7 +15237,17 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 340.36) (xy 40.64 340.36)
+			(xy 450.85 91.44) (xy 480.06 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da52bb3f-fc22-4787-a384-e7e637795c89")
+	)
+	(wire
+		(pts
+			(xy 35.56 340.36) (xy 54.61 340.36)
 		)
 		(stroke
 			(width 0)
@@ -14679,6 +15414,16 @@
 			(type default)
 		)
 		(uuid "df93a123-db0a-4efc-8e75-17395aa494fb")
+	)
+	(wire
+		(pts
+			(xy 504.19 49.53) (xy 523.24 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfa6bbf1-4a9b-4642-83af-b6cdf7a96322")
 	)
 	(wire
 		(pts
@@ -14852,16 +15597,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 90.17) (xy 60.96 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9927a62-dfda-4f8a-a396-f8092ad61bff")
-	)
-	(wire
-		(pts
 			(xy 215.9 212.09) (xy 218.44 212.09)
 		)
 		(stroke
@@ -14932,6 +15667,16 @@
 	)
 	(wire
 		(pts
+			(xy 450.85 91.44) (xy 450.85 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edd22c61-7aeb-4a5a-a21f-87e0e938c19b")
+	)
+	(wire
+		(pts
 			(xy 207.01 135.89) (xy 209.55 135.89)
 		)
 		(stroke
@@ -14989,6 +15734,16 @@
 			(type default)
 		)
 		(uuid "efe2d7ae-959c-4559-9776-74162a0e581f")
+	)
+	(wire
+		(pts
+			(xy 450.85 92.71) (xy 444.5 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0084cde-4ddb-4646-a72d-ce7b846c1b05")
 	)
 	(wire
 		(pts
@@ -15092,6 +15847,16 @@
 	)
 	(wire
 		(pts
+			(xy 523.24 49.53) (xy 523.24 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f859af4e-9da3-4a59-aa4a-f055e9b5571f")
+	)
+	(wire
+		(pts
 			(xy 269.24 74.93) (xy 285.75 74.93)
 		)
 		(stroke
@@ -15102,7 +15867,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 393.7) (xy 40.64 393.7)
+			(xy 35.56 393.7) (xy 54.61 393.7)
 		)
 		(stroke
 			(width 0)
@@ -15989,6 +16754,92 @@
 		)
 	)
 	(symbol
+		(lib_id "LED:LTST-C235KGKRKT")
+		(at 487.68 93.98 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0253fee3-7242-4cc4-9ad9-dd55363bbd51")
+		(property "Reference" "D2"
+			(at 487.68 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LTST-C235KGKRKT"
+			(at 487.68 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_LiteOn_LTST-C235KGKRKT"
+			(at 486.918 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS22-2009-0219/LTST-C235KGKRKT.pdf"
+			(at 486.918 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LED dual red/green, 4-pin, down-facing"
+			(at 487.68 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c39f46a-a2a3-44c1-b97b-ff4fe34a1a8a")
+		)
+		(pin "4"
+			(uuid "7c29247e-5313-4932-87e9-5be03bffaf69")
+		)
+		(pin "2"
+			(uuid "172acca5-e0f0-48fb-b926-8def6fa6be50")
+		)
+		(pin "3"
+			(uuid "871a5903-6c3c-43fd-ad53-e35a20efb746")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 265.43 68.58 90)
 		(unit 1)
@@ -16197,97 +17048,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "C59")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 43.18 393.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "03f0c21d-e60d-4f27-be67-6a4f656a3eca")
-		(property "Reference" "R16"
-			(at 43.18 387.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 43.18 389.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 43.18 398.272 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 41.91 402.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 43.18 405.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 43.18 400.558 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8c22dd62-133f-429e-955b-1aec9a4744a9")
-		)
-		(pin "1"
-			(uuid "d063879b-5087-46b5-b194-4c4673fd6b9a")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -16831,6 +17591,84 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "C56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 81.28 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "08a966b1-915f-479f-9565-e0166f9b9e2e")
+		(property "Reference" "#PWR0102"
+			(at 81.28 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 81.28 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 81.28 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "25eb9efb-31a5-4822-a3b2-638c81f6facc")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -18378,97 +19216,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 46.99 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1b53ef19-b61b-48c8-b294-d4cae1d6d259")
-		(property "Reference" "R19"
-			(at 46.99 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 46.99 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 46.99 50.292 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 45.72 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 46.99 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 46.99 52.578 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "210ace65-4c5f-44f8-8dd1-f5001ed4bd5c")
-		)
-		(pin "1"
-			(uuid "0b3ad987-7725-45be-9a4a-26ba497169e0")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 255.27 190.5 0)
 		(mirror x)
@@ -18975,97 +19722,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "R38")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 43.18 340.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "20d6dffb-e972-4c9f-ac5f-b710d3555ac7")
-		(property "Reference" "R34"
-			(at 43.18 334.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 43.18 336.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 43.18 344.932 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 41.91 349.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 43.18 351.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 43.18 347.218 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "47ecb3ba-fd45-4398-8554-921588b7d23d")
-		)
-		(pin "1"
-			(uuid "f2b85a47-6130-4f78-a2fc-207a9595161e")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -19675,97 +20331,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 50.8 391.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "26fea5ab-9963-4c1e-ad37-227620cdbfa1")
-		(property "Reference" "R17"
-			(at 50.8 384.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 50.8 387.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 50.8 395.732 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 49.53 400.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 50.8 402.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 50.8 398.018 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "38f1e7dc-5b53-4f30-ad94-d6f1758e8ba0")
-		)
-		(pin "2"
-			(uuid "598d570f-6698-4449-bb98-2717efa07b01")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDPWR")
 		(at 217.17 173.99 180)
 		(unit 1)
@@ -20138,7 +20703,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "10uf"
 			(at 64.77 185.4262 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20708,6 +21273,84 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "U13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 508 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e42d8d9-be72-4174-a079-32b3fddd3b02")
+		(property "Reference" "#PWR099"
+			(at 508 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 508 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 508 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 508 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 508 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b427d0d5-0596-4431-93a8-51780abc63e0")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -21681,97 +22324,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 52.07 185.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "379abc84-971f-4286-9cca-22aca96e18e7")
-		(property "Reference" "R29"
-			(at 52.07 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 52.07 181.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 52.07 189.992 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 50.8 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 52.07 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 52.07 192.278 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b695628e-32b4-4353-a968-8b38b1bf0a46")
-		)
-		(pin "2"
-			(uuid "3b06501f-9b95-426d-96e5-1c2df2008563")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 81.28 152.4 0)
 		(unit 1)
@@ -21922,6 +22474,84 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 78.74 320.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3981d92f-28ef-4d16-a71e-d99ab61a329d")
+		(property "Reference" "#PWR0106"
+			(at 78.74 323.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 78.74 314.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 78.74 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c2edd67-9359-4d94-aa14-5742b07fe35b")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -22362,97 +22992,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 52.07 242.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3d557df9-ec93-4b29-bea0-e9b44c01a490")
-		(property "Reference" "R3"
-			(at 52.07 236.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 52.07 238.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 52.07 247.142 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 50.8 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 52.07 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 52.07 249.428 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5d499b78-990b-48fa-a447-b71e5ed4e828")
-		)
-		(pin "2"
-			(uuid "846ecfd2-b71a-4f64-9c3a-699fd0613051")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -24769,6 +25308,84 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
+		(at 78.74 373.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ccfd8fd-fe03-45d8-a132-d174068a8921")
+		(property "Reference" "#PWR0107"
+			(at 78.74 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 78.74 368.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 78.74 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65e75398-2e3d-4c92-bbc3-25a0d1bd820f")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR0107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
 		(at 212.09 93.98 0)
 		(unit 1)
 		(body_style 1)
@@ -24919,6 +25536,164 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 499.11 100.33 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5fae4a3b-51dd-41b9-be34-856ab11f1d19")
+		(property "Reference" "R3"
+			(at 499.11 93.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "500"
+			(at 499.11 96.52 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 499.11 98.552 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 499.11 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 499.11 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02213542-6d7a-4820-81b8-d4deffc600b1")
+		)
+		(pin "2"
+			(uuid "6fef61fa-c902-4c9e-a002-07f452f4d6d2")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 486.41 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "66e6a422-1a0c-4218-8506-b8594d84a0d3")
+		(property "Reference" "#PWR097"
+			(at 486.41 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 486.41 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 486.41 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 486.41 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 486.41 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9851da51-715a-44f7-95f1-a80baba92dce")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -26132,6 +26907,112 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_ARM_JTAG_SWD_10")
+		(at 491.49 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6e9a7a3e-3bcc-43f6-9880-890fe587cbb1")
+		(property "Reference" "J5"
+			(at 480.06 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_ARM_JTAG_SWD_10"
+			(at 480.06 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 491.49 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf"
+			(at 482.6 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface"
+			(at 491.49 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "2ec74e3f-ae5c-40a6-bfd3-d607fccb1a67")
+		)
+		(pin "3"
+			(uuid "0223cd55-7a1a-4c70-ae9c-90a62a58a8ac")
+		)
+		(pin "6"
+			(uuid "2316849e-7362-4a0f-855e-73b8d400ac7d")
+		)
+		(pin "4"
+			(uuid "d4aa0099-8ae6-490c-94b9-c2f640239679")
+		)
+		(pin "2"
+			(uuid "dc3e8ec3-055e-4dc6-862c-7dbc37e7ad7d")
+		)
+		(pin "5"
+			(uuid "6d6594ac-c43e-457f-a998-2e3c9ea20292")
+		)
+		(pin "7"
+			(uuid "8d77604c-dd89-4f76-8594-cd84566b9e9c")
+		)
+		(pin "10"
+			(uuid "9afc1483-3787-499f-a821-4ba622bd20a2")
+		)
+		(pin "1"
+			(uuid "c7f59593-cb1f-4d1b-88a9-748eca11bf93")
+		)
+		(pin "9"
+			(uuid "387b0460-8872-4e03-affd-11e16ab44a14")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Sensor_Temperature:AD8495")
 		(at 85.09 44.45 0)
 		(unit 1)
@@ -26401,97 +27282,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "U10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 44.45 290.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "701c95eb-d2c9-4bcf-8fce-4d91f57e0d09")
-		(property "Reference" "R31"
-			(at 44.45 284.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 44.45 287.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 44.45 295.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 43.18 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 44.45 302.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 44.45 297.688 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "42a1431d-2b7e-4f5a-8b08-4c47c23847ba")
-		)
-		(pin "1"
-			(uuid "309fe2c4-2c5f-4b8d-a041-9fac517a1272")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -26951,7 +27741,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "10uf"
 			(at 67.31 43.1862 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27823,6 +28613,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 499.11 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "84d9d6f3-9e7e-4202-882f-9edec77cdd59")
+		(property "Reference" "R2"
+			(at 499.11 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 499.11 87.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 499.11 93.218 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 499.11 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 499.11 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3e983cd-b57b-47b9-a526-4e6d9cecbd27")
+		)
+		(pin "2"
+			(uuid "6f1e0b39-566b-4038-a2b3-090bde7c7200")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_SparkFun-Capacitor:0.1uF_0402_16V_10%")
 		(at 63.5 137.16 0)
 		(unit 1)
@@ -27845,7 +28715,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "10uf"
 			(at 66.04 135.8962 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28391,6 +29261,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 82.55 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8de1592d-efa1-441b-b28f-c77c146c6191")
+		(property "Reference" "#PWR0100"
+			(at 82.55 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 82.55 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 82.55 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 82.55 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d4d8a09-2aa4-4496-8054-0b92a8c2016f")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR0100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 265.43 57.15 90)
 		(unit 1)
@@ -28512,7 +29460,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "10uf"
 			(at 63.5 337.8262 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28899,6 +29847,84 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "C63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 80.01 270.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b3e1c4c-3f95-4c4c-b1c2-4d04db20fd6d")
+		(property "Reference" "#PWR0105"
+			(at 80.01 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 80.01 265.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 80.01 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2556208f-43b3-4e48-b0f4-ad1e3a3770d6")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -29772,97 +30798,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 44.45 187.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a5804148-59ad-4211-b6a2-2e40f0a9d3b8")
-		(property "Reference" "R28"
-			(at 44.45 181.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 44.45 184.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 44.45 192.532 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 43.18 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 44.45 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 44.45 194.818 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c33aaa2e-24b7-4672-9aa9-1b834c03361c")
-		)
-		(pin "1"
-			(uuid "2d63ba47-eda1-47c7-b23a-cea76eb6ee82")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 212.09 100.33 180)
 		(unit 1)
@@ -30381,7 +31316,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "10uf"
 			(at 66.04 90.1762 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31152,97 +32087,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 45.72 138.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "baba39c1-3273-4d32-ba37-1742324a8d01")
-		(property "Reference" "R25"
-			(at 45.72 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 45.72 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 45.72 143.002 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 44.45 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 45.72 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 45.72 145.288 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "653c44eb-3cdd-4b4e-adb4-9041db1ef97e")
-		)
-		(pin "1"
-			(uuid "551c3596-decd-4b23-93b7-d0ec9660a483")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 58.42 55.88 0)
 		(unit 1)
@@ -31537,7 +32381,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "10uf"
 			(at 63.5 391.1662 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32118,97 +32962,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 44.45 245.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c266ffeb-db74-4d0b-9441-15ac9dd9895a")
-		(property "Reference" "R2"
-			(at 44.45 238.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 44.45 241.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 44.45 249.682 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 43.18 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 44.45 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 44.45 251.968 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ae42aabb-c1fe-4635-85c5-e5f0e4f1dd27")
-		)
-		(pin "1"
-			(uuid "cd572342-c6fa-4905-8045-4d5230e5dd6a")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_SparkFun-Capacitor:0.1uF_0402_16V_10%")
 		(at 71.12 257.81 0)
 		(unit 1)
@@ -32512,97 +33265,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 45.72 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c47a7b47-e126-40b5-ab5f-c717184d8134")
-		(property "Reference" "R22"
-			(at 45.72 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 45.72 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 45.72 97.282 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 44.45 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 45.72 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 45.72 99.568 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b10e0ac5-b262-431e-9bdf-eca6369150f7")
-		)
-		(pin "1"
-			(uuid "3b91237b-2ac5-483a-b8f1-5f0203b3fb5d")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -33022,97 +33684,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 50.8 337.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c71ff2ee-9fa8-4334-b406-eb383f23c2dc")
-		(property "Reference" "R35"
-			(at 50.8 331.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 50.8 334.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 50.8 342.392 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 49.53 346.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 50.8 349.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 50.8 344.678 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d38a64ab-e64d-487b-b960-f1dba4900424")
-		)
-		(pin "2"
-			(uuid "60bc24a7-3c4f-479a-8cdf-e0ccc5146d4c")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 63.5 107.95 0)
 		(unit 1)
@@ -33289,97 +33860,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 52.07 288.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c9147b1e-2b8a-4a24-ac77-07fd9f03b1db")
-		(property "Reference" "R32"
-			(at 52.07 281.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 52.07 284.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 52.07 292.862 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 50.8 297.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 52.07 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 52.07 295.148 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "033dbe52-f443-4fce-ae90-769a29c7d65c")
-		)
-		(pin "2"
-			(uuid "74c1b4a9-9ca0-44d6-b758-fb15bc427bde")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -35168,6 +35648,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 494.03 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d7f1b851-61b3-4f82-b818-a1ca1b991378")
+		(property "Reference" "#PWR096"
+			(at 494.03 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 494.03 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 494.03 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 494.03 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 494.03 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b744ef6-e065-4abd-8c88-4a2d69f93e23")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR096")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDA")
 		(at 218.44 209.55 90)
 		(unit 1)
@@ -35241,97 +35799,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 53.34 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d92fdda4-9b3c-458d-9744-a59f68d015cd")
-		(property "Reference" "R23"
-			(at 53.34 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 53.34 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 53.34 94.742 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 52.07 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 53.34 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 53.34 97.028 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ffa2a546-2829-4195-8db7-3af74548459b")
-		)
-		(pin "2"
-			(uuid "9361ec09-5440-4185-ba6a-eb94e8e4d65e")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -35796,6 +36263,84 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 80.01 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dd1af593-a80d-4adb-ac1f-c15da6512d9c")
+		(property "Reference" "#PWR0103"
+			(at 80.01 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 80.01 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 80.01 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f694df4-3434-4925-9f5a-c032aa2985a1")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -36293,7 +36838,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "10uf"
 			(at 64.77 242.5762 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36380,6 +36925,84 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 81.28 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e29ed3f8-3f62-4f6d-9684-cc288f4c17a4")
+		(property "Reference" "#PWR0101"
+			(at 81.28 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 81.28 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 81.28 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6481fb1e-474c-43b3-a261-86aeb1e670e8")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -37044,7 +37667,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "10uf"
 			(at 64.77 288.2962 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37307,6 +37930,162 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 502.92 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ee0d2b64-2858-4780-8212-e426b7eb46de")
+		(property "Reference" "#PWR098"
+			(at 502.92 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 502.92 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 502.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 502.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 502.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "769ea6a7-947b-4813-89f2-a8384432e46c")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR098")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 80.01 224.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "efe437dd-e3f1-406a-8ffc-6dc56ada0708")
+		(property "Reference" "#PWR0104"
+			(at 80.01 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 80.01 219.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 80.01 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4cddafff-641f-454d-81ce-df8e29dc5da0")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 54.61 403.86 0)
 		(unit 1)
@@ -37379,97 +38158,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 54.61 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f5154376-bee3-4631-a445-4a1bc7089c64")
-		(property "Reference" "R20"
-			(at 54.61 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 54.61 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 54.61 47.752 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 53.34 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 54.61 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 54.61 50.038 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9f59db03-b33d-4d65-99c8-62eac85ef74b")
-		)
-		(pin "2"
-			(uuid "b1d3e0ff-ef06-452d-bf18-7c20234bef04")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -37841,97 +38529,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "C53")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_SparkFun-Resistor:1M_0402")
-		(at 53.34 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f7dae1e9-aad5-4c23-8919-a48590b6027a")
-		(property "Reference" "R26"
-			(at 53.34 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 53.34 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
-			(at 53.34 140.462 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 52.07 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 53.34 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-15185"
-			(at 53.34 142.748 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "479cc67a-6967-4333-ae01-1c1ea7da46b7")
-		)
-		(pin "2"
-			(uuid "04c1ebe9-c74c-4faa-ad00-c07c343d4e25")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -38391,9 +38988,8 @@
 	)
 	(group ""
 		(uuid "13fee74a-7eb4-4a69-866b-3754718d2d74")
-		(members "03f0c21d-e60d-4f27-be67-6a4f656a3eca" "0988aa9c-23c6-41ec-b5fd-e23beb7fece5"
-			"2486f515-818f-4d39-8819-030267e5bfe0" "25141288-57db-469e-925b-b74a7d72b0ef"
-			"25cc5e7b-4943-4f16-a117-01934aaa26ba" "26fea5ab-9963-4c1e-ad37-227620cdbfa1"
+		(members "0988aa9c-23c6-41ec-b5fd-e23beb7fece5" "2486f515-818f-4d39-8819-030267e5bfe0"
+			"25141288-57db-469e-925b-b74a7d72b0ef" "25cc5e7b-4943-4f16-a117-01934aaa26ba"
 			"2a314d91-5663-432c-83b8-9982caceed47" "2a43c7a0-e5e9-4504-8076-0b24a43b4ea7"
 			"2afb6b57-b530-4965-b5a3-aa3f7f99c402" "2f0c1041-674b-4ed9-a774-b90d74d1f335"
 			"2f4dde02-3f01-45ec-9ae0-0855d2d3ed0a" "2ffc58b5-717a-4b47-a3a5-7441af4441c5"
@@ -38404,12 +39000,11 @@
 			"84d6dd36-7165-496f-9dac-c5a2abc3c224" "860b8f5a-8491-4bf3-b254-7d68d4a3bc04"
 			"8ee56e86-1984-4b03-ac65-481d03c3c4d0" "902828fd-1670-45b2-a700-3b0f464e5fdf"
 			"943bd463-bb19-41e9-9442-d04e370f58e0" "9a5baffe-70f0-4e28-b6d1-f9d8f8e10c3b"
-			"a38fd042-75ba-4d06-b2f0-f8e446575517" "a658efa0-d4b7-4198-b6cf-c1c686c24727"
-			"a7c6e5ea-8ad5-4c53-8497-31bdd91bb6cf" "a89e4afd-6859-4b5d-b1dd-f4cbe6cae837"
-			"abfaf684-65bc-4665-9027-29448f9deeae" "aef241a3-121a-4dff-806b-c3f2aa755439"
-			"b1a81aaa-6b02-4bf2-acb9-e468ca7aa640" "b435c22c-4ff7-4b0b-8b51-470f13863ee6"
-			"bc76283b-3119-4099-bf08-de9a629967e3" "bcef55c6-da49-436c-8ee4-01dc711da1bd"
-			"c4445410-44e6-4668-ade4-c6614cdfb646" "c81a80e6-4f71-4ac1-b49a-af2cad811a5a"
+			"a38fd042-75ba-4d06-b2f0-f8e446575517" "a7c6e5ea-8ad5-4c53-8497-31bdd91bb6cf"
+			"a89e4afd-6859-4b5d-b1dd-f4cbe6cae837" "abfaf684-65bc-4665-9027-29448f9deeae"
+			"aef241a3-121a-4dff-806b-c3f2aa755439" "b1a81aaa-6b02-4bf2-acb9-e468ca7aa640"
+			"b435c22c-4ff7-4b0b-8b51-470f13863ee6" "bc76283b-3119-4099-bf08-de9a629967e3"
+			"bcef55c6-da49-436c-8ee4-01dc711da1bd" "c81a80e6-4f71-4ac1-b49a-af2cad811a5a"
 			"d25b1acb-0206-4da0-8196-e83b76bb055b" "e945a04c-34b1-4334-8691-c6bcdd9b2792"
 			"ecdb7bba-8438-4df5-8924-86a585d984c8" "ed18da6d-248e-4163-9939-4eedf5ebb57e"
 			"f33ad7d5-22cd-47cc-8d38-bbf367484bd2" "fa2f3d2f-2f6b-4681-98cd-7ec74f62f04e"
@@ -38429,8 +39024,7 @@
 		(uuid "553d56de-bf54-4214-ae0a-a5eb9b0292f0")
 		(members "00f9d778-5890-48db-ac7a-0750ed1a1a62" "07a24ad2-5573-4e09-b2a7-80b40d09099d"
 			"11085655-da7b-448e-ab5a-26f814fddf5c" "1b40f605-d4a7-4079-b253-91a9186f75d9"
-			"1c348e8f-febb-42d8-8310-1ea06402e938" "23964e41-667f-4b34-ba03-be9e93ea1491"
-			"23fcd3cc-158b-47b7-bcb6-8bfb27e73b02" "3d557df9-ec93-4b29-bea0-e9b44c01a490"
+			"23964e41-667f-4b34-ba03-be9e93ea1491" "23fcd3cc-158b-47b7-bcb6-8bfb27e73b02"
 			"4685ca97-0c98-4339-a58f-8180362eea9c" "495b48db-8407-416a-9dae-d813438649e4"
 			"6119ab18-5152-4b9f-98de-31ea21629756" "658b9120-5fb8-4cd9-8f81-149c444de91f"
 			"660b6119-ed42-481b-9e86-83318806c156" "6e88937b-ccc1-45f9-bee9-815a3ddb9dfb"
@@ -38439,12 +39033,11 @@
 			"834cf230-f81f-41cf-bff2-3c1db087261d" "84cbc6f1-0f52-406c-952e-4712086a8693"
 			"859150d1-0739-4a9d-8fa8-192d5296c94e" "87b6ecdc-95dc-43da-9f1f-20f23a4b8e4f"
 			"88204cb2-88ff-49df-a35f-e85755364738" "a6bb153e-1f14-4278-8b14-4f2116b5028a"
-			"a6fb428a-8153-4bb9-bffe-a6dd65207cf6" "a75f4d37-a9ef-4013-8aae-7bb8ba583f8e"
-			"a82da11b-034c-4f44-a60d-7627bf0b32a8" "b677b272-08ea-4399-848b-cbe3873dd1d3"
-			"b781b399-4090-4183-ab7d-302ef431ca5b" "b99e4de6-a387-41f0-b925-ec1576615681"
-			"ba2d6469-9f94-4680-82ca-4af306b88c04" "be5459ea-a2ae-4b50-bda3-d49fccd6a968"
-			"bfa0084f-10fe-4f8a-ad61-ccf2e728899b" "c00626c2-8e19-48ab-98fb-af6bfdaf7d86"
-			"c266ffeb-db74-4d0b-9441-15ac9dd9895a" "c2ad2848-8977-459f-ae53-40d40cb217b0"
+			"a75f4d37-a9ef-4013-8aae-7bb8ba583f8e" "a82da11b-034c-4f44-a60d-7627bf0b32a8"
+			"b677b272-08ea-4399-848b-cbe3873dd1d3" "b781b399-4090-4183-ab7d-302ef431ca5b"
+			"b99e4de6-a387-41f0-b925-ec1576615681" "ba2d6469-9f94-4680-82ca-4af306b88c04"
+			"be5459ea-a2ae-4b50-bda3-d49fccd6a968" "bfa0084f-10fe-4f8a-ad61-ccf2e728899b"
+			"c00626c2-8e19-48ab-98fb-af6bfdaf7d86" "c2ad2848-8977-459f-ae53-40d40cb217b0"
 			"c5e765e6-5d79-4101-9ee7-11a3dc42736e" "cb92d4ab-16c4-4aa8-81b6-553e89672f14"
 			"d2beb30c-7106-489c-9fc1-a3fdd74578cd" "d6b0d51c-55ab-4d88-975b-e7b3e8e5f37d"
 			"d83f1fc2-c8b8-42bf-9b93-802997b5e55e" "dc3df1c5-d005-4b1c-b1a7-737e67019eec"
@@ -38467,24 +39060,22 @@
 			"0fe405ea-2b67-426f-847c-8a85f3af42f1" "26a55697-4bd2-4b45-9f24-5fb745a558e2"
 			"27ea9779-5e21-4228-95cc-e3d870edf210" "283c75c2-216f-4b4d-bd98-4fed8af1b753"
 			"330c183c-e7a3-40b6-b49c-13ffa87e50a7" "36b80102-edcc-4959-bda5-afeba83828bd"
-			"36e97c63-6128-4ab7-8cd5-3e03556f6ec1" "38593093-246c-4807-8950-2e30af1ab297"
-			"38fc9e4b-4386-4f31-8adf-22cbab092831" "3a508116-664d-4cb7-9b6e-5a7ee4041d45"
-			"3e554464-c068-4d0b-b7e5-138b9d3fb9be" "4d21fa0e-eb0e-42fe-8251-db74d2aebb0d"
-			"4d965b14-5238-484e-888b-f197610315ca" "575f8771-789d-4203-b920-ad2ed3cc33df"
-			"5bed1284-d2c3-40d8-9450-6d16f90e27cb" "5da426a8-e654-48aa-844d-cdbd841993a2"
-			"6cf3f1da-b159-43ad-a45f-792e8c49ac03" "79e9d3e3-9d36-4b0b-b71b-95388c7603f7"
-			"7cbed25e-ecb7-43ad-be6d-b440a0354c8b" "7e385fdf-bbec-4d20-8793-52cd9a437ba6"
-			"8537bdf0-b819-4373-9d90-e4d909f92989" "8dda0bbf-1ece-4393-b646-193499d17246"
-			"9b6bebe6-2213-4586-88eb-a857abcb59f8" "9b6f78f7-524c-4110-a146-53ed191d099e"
-			"aca4875f-37b6-4402-9a7e-0d3e56280e46" "ad8b0af9-e41e-48bd-9263-e10aa0604aa5"
-			"b5aabbb6-9d6b-457d-99b5-dba62e7d3b48" "b8524308-7bdf-4ffd-a932-28808a6a272c"
-			"baba39c1-3273-4d32-ba37-1742324a8d01" "bcfd2b56-fc14-406a-aeb4-b07496ff9d98"
+			"36e97c63-6128-4ab7-8cd5-3e03556f6ec1" "38fc9e4b-4386-4f31-8adf-22cbab092831"
+			"3a508116-664d-4cb7-9b6e-5a7ee4041d45" "3e554464-c068-4d0b-b7e5-138b9d3fb9be"
+			"4d21fa0e-eb0e-42fe-8251-db74d2aebb0d" "4d965b14-5238-484e-888b-f197610315ca"
+			"575f8771-789d-4203-b920-ad2ed3cc33df" "5bed1284-d2c3-40d8-9450-6d16f90e27cb"
+			"5da426a8-e654-48aa-844d-cdbd841993a2" "6cf3f1da-b159-43ad-a45f-792e8c49ac03"
+			"79e9d3e3-9d36-4b0b-b71b-95388c7603f7" "7cbed25e-ecb7-43ad-be6d-b440a0354c8b"
+			"7e385fdf-bbec-4d20-8793-52cd9a437ba6" "8537bdf0-b819-4373-9d90-e4d909f92989"
+			"8dda0bbf-1ece-4393-b646-193499d17246" "9b6bebe6-2213-4586-88eb-a857abcb59f8"
+			"9b6f78f7-524c-4110-a146-53ed191d099e" "aca4875f-37b6-4402-9a7e-0d3e56280e46"
+			"ad8b0af9-e41e-48bd-9263-e10aa0604aa5" "b5aabbb6-9d6b-457d-99b5-dba62e7d3b48"
+			"b8524308-7bdf-4ffd-a932-28808a6a272c" "bcfd2b56-fc14-406a-aeb4-b07496ff9d98"
 			"c1882880-6b3a-460f-8a11-55edcd426c93" "c8e0e26e-ad3d-4439-a9b8-664a164bf870"
 			"cf832433-4c11-47e9-aabc-c153109b19e8" "d3cae523-f0a3-46ce-a69b-2ef24e9b87bb"
-			"d4c1cf78-a9ef-404b-bdab-f2aba99969d8" "db0d2aaf-d76f-4106-b16c-e4d18d7375b1"
-			"db7499ef-6b9d-4633-a721-a1bae7323c51" "e002224d-2789-41cf-87dc-03c22fa45819"
-			"e406e48d-692e-4781-ae1d-a2a2b45f35a4" "ee18d5a9-8d0a-44db-872c-a0a5a1d0a92a"
-			"f48dc2bb-0146-4871-bb37-aecdb1a163cb" "f7dae1e9-aad5-4c23-8919-a48590b6027a"
+			"db0d2aaf-d76f-4106-b16c-e4d18d7375b1" "db7499ef-6b9d-4633-a721-a1bae7323c51"
+			"e002224d-2789-41cf-87dc-03c22fa45819" "e406e48d-692e-4781-ae1d-a2a2b45f35a4"
+			"ee18d5a9-8d0a-44db-872c-a0a5a1d0a92a" "f48dc2bb-0146-4871-bb37-aecdb1a163cb"
 			"ff2d6a1e-484b-4928-8a8e-b7bf2bc62a1a"
 		)
 	)
@@ -38493,25 +39084,23 @@
 		(members "04c0a060-640c-4581-978f-d1b4c6168659" "06ad06bf-892c-4a95-abff-1cf88325053e"
 			"0a2a0874-f4a3-4c8a-88ec-c624d985a048" "0a66a0f2-2a74-4659-886e-5186f76072b6"
 			"10423aa7-9542-482f-9606-68581796b7b6" "12d1c1d3-79ee-44ad-b00c-25190432df2b"
-			"142cad06-1093-42dd-9ed7-2f5b14464d25" "1aba6a0d-44d5-439f-986e-a9e0a19ba60b"
-			"1b53ef19-b61b-48c8-b294-d4cae1d6d259" "3131a9b1-74c8-41ae-bea2-39cc1a2255f0"
+			"1aba6a0d-44d5-439f-986e-a9e0a19ba60b" "3131a9b1-74c8-41ae-bea2-39cc1a2255f0"
 			"35407ea6-f4d8-488d-9d09-81e3e492e226" "3db213bc-d908-4b43-9f87-665467a47a53"
-			"4120a717-3d58-4206-9003-1997c3216d8e" "58d076a5-795a-4ad3-9c35-aef07d27890d"
-			"6c9d7d01-5072-46a7-9d69-58616b8ef5fe" "754b8a69-7831-4018-865d-c102e2b064dd"
-			"7630026b-1136-41d2-8b3a-b59aabcd1a2c" "770e5064-c8d5-4fe7-959c-55277a5d8786"
-			"7a5953e8-8373-44c2-9fda-a8ad310f5427" "8ee66d9d-b9fe-448e-a733-6cc81e5cae52"
-			"909eff41-1b04-44f7-b543-d688ee978b08" "95a2025f-55ee-48d9-bddc-9b29a97bd34e"
-			"9713df91-c4c2-4e64-8653-b35e611fafae" "a39739e5-e6e5-4bd6-be67-11bb385cbb04"
-			"b293322b-07bd-404b-b878-4b6af6373ef9" "b30f71dc-9fd8-4917-ba6d-eab794622e67"
-			"b4ea5ba3-58e4-4782-b0bf-8657398b2ee1" "b620ec7e-4599-4d09-97f1-98e1d28b96b4"
-			"bb9b94ab-0809-449b-8594-833100f6b311" "bd4800b6-a6de-4268-898b-c2105e9fa828"
-			"befc4fd4-6f04-4275-9c61-1083e4e3d682" "c382b0ce-f43b-4334-bbca-5e24bdd00878"
-			"c4d9615d-31cc-4a60-8e4b-845b88fe3057" "d0996d1d-7470-4def-893f-a160780decdf"
-			"d2a31362-eba6-4e91-9867-0249cf2b8656" "d9cc367c-a8a5-40dc-8931-02edc7ffd2b4"
-			"da9f426b-6cef-4bb5-8c97-40a4538065d5" "dbcfeb5f-7b26-4831-83d3-5c6de12deec9"
-			"dd3ffc62-1699-4dba-a480-ed3a5cdc04c3" "ec06b3b8-08ab-4ba5-8051-f8c3945aafef"
-			"ef8f6019-cc90-4fd6-983a-75bae16c601e" "f365ede2-af34-4336-ad60-e3c57979cc93"
-			"f5154376-bee3-4631-a445-4a1bc7089c64" "fba62e3e-ca3e-4f94-a175-3df6bc107b2a"
+			"58d076a5-795a-4ad3-9c35-aef07d27890d" "6c9d7d01-5072-46a7-9d69-58616b8ef5fe"
+			"754b8a69-7831-4018-865d-c102e2b064dd" "7630026b-1136-41d2-8b3a-b59aabcd1a2c"
+			"770e5064-c8d5-4fe7-959c-55277a5d8786" "7a5953e8-8373-44c2-9fda-a8ad310f5427"
+			"8ee66d9d-b9fe-448e-a733-6cc81e5cae52" "909eff41-1b04-44f7-b543-d688ee978b08"
+			"95a2025f-55ee-48d9-bddc-9b29a97bd34e" "9713df91-c4c2-4e64-8653-b35e611fafae"
+			"a39739e5-e6e5-4bd6-be67-11bb385cbb04" "b293322b-07bd-404b-b878-4b6af6373ef9"
+			"b30f71dc-9fd8-4917-ba6d-eab794622e67" "b4ea5ba3-58e4-4782-b0bf-8657398b2ee1"
+			"b620ec7e-4599-4d09-97f1-98e1d28b96b4" "bb9b94ab-0809-449b-8594-833100f6b311"
+			"bd4800b6-a6de-4268-898b-c2105e9fa828" "befc4fd4-6f04-4275-9c61-1083e4e3d682"
+			"c382b0ce-f43b-4334-bbca-5e24bdd00878" "c4d9615d-31cc-4a60-8e4b-845b88fe3057"
+			"d0996d1d-7470-4def-893f-a160780decdf" "d2a31362-eba6-4e91-9867-0249cf2b8656"
+			"d9cc367c-a8a5-40dc-8931-02edc7ffd2b4" "da9f426b-6cef-4bb5-8c97-40a4538065d5"
+			"dbcfeb5f-7b26-4831-83d3-5c6de12deec9" "dd3ffc62-1699-4dba-a480-ed3a5cdc04c3"
+			"ec06b3b8-08ab-4ba5-8051-f8c3945aafef" "ef8f6019-cc90-4fd6-983a-75bae16c601e"
+			"f365ede2-af34-4336-ad60-e3c57979cc93" "fba62e3e-ca3e-4f94-a175-3df6bc107b2a"
 			"feab93df-bc8e-4f8b-8419-01fdc0b69712"
 		)
 	)
@@ -38531,18 +39120,16 @@
 			"274f743f-a62e-41f6-b542-79700ee541cd" "2aad9a4b-a306-4163-9b7f-6b06596faa93"
 			"2d144e82-e33a-453c-ba41-0b420cb33ae7" "31598896-2199-4c79-9e73-08f69c9d6ff9"
 			"32acdde8-7478-40b6-b013-fc0a76767972" "33937014-d803-4a0c-8183-9d6c53a3dad2"
-			"379abc84-971f-4286-9cca-22aca96e18e7" "38779345-7309-4408-8772-523992097a48"
-			"3f0d233c-8bbb-408e-b24a-6efdc4fa35ac" "452040ab-0214-490f-8ae8-1c583519e7ee"
-			"453830fe-87d0-4858-970d-859ec667be23" "4dadbcf0-8965-45ee-b0b6-5ab7bc1f83a4"
-			"532069fb-1dcf-4e89-8219-4106ecd8c906" "59c96357-e700-42d4-9216-d82341686921"
-			"5a1c7e17-9eaf-49da-af85-25ce08a871f5" "63dcb2e9-f407-4c7f-9ec6-28c76ed683c8"
-			"659624ed-7938-446f-bc54-02e337c41581" "6a232674-f72a-469f-805c-a7497ca1d68f"
-			"6c193ab7-3763-48a6-a9c4-2515c6d854b5" "6ccd753f-91e7-4901-828f-c405181560c9"
-			"7593d331-098c-4f1d-91f2-757d2468be04" "789f8ea1-7228-49f6-bdbc-cf08d983b8d0"
+			"38779345-7309-4408-8772-523992097a48" "3f0d233c-8bbb-408e-b24a-6efdc4fa35ac"
+			"452040ab-0214-490f-8ae8-1c583519e7ee" "453830fe-87d0-4858-970d-859ec667be23"
+			"4dadbcf0-8965-45ee-b0b6-5ab7bc1f83a4" "532069fb-1dcf-4e89-8219-4106ecd8c906"
+			"59c96357-e700-42d4-9216-d82341686921" "5a1c7e17-9eaf-49da-af85-25ce08a871f5"
+			"63dcb2e9-f407-4c7f-9ec6-28c76ed683c8" "659624ed-7938-446f-bc54-02e337c41581"
+			"6a232674-f72a-469f-805c-a7497ca1d68f" "6c193ab7-3763-48a6-a9c4-2515c6d854b5"
+			"6ccd753f-91e7-4901-828f-c405181560c9" "7593d331-098c-4f1d-91f2-757d2468be04"
 			"79169acc-ed54-4515-8d07-f8821c4423c3" "7fd1fb17-d9a7-4c89-b5cf-8b3d3dd9d0b4"
 			"88555395-cf57-4e1f-b972-c66df19c5f48" "8a96959d-ecb0-4b83-b285-40eb3993b762"
-			"a211b162-13dd-47a4-8788-0ce104f3b931" "a5804148-59ad-4211-b6a2-2e40f0a9d3b8"
-			"af268296-cacf-4370-b960-442efe32d05b" "b156e3b4-de6a-454a-94e2-d8fc42a2d66c"
+			"a211b162-13dd-47a4-8788-0ce104f3b931" "af268296-cacf-4370-b960-442efe32d05b"
 			"bc0f753f-c1c9-42ad-92ea-57ee772f84b8" "bf8a184e-b5f5-49b9-b787-c2e953430a01"
 			"c0f3d5ed-80ba-4e5c-aa5e-f1b3bf987eb5" "c403240f-f153-4cc3-8e9f-cb596a793d07"
 			"d35d4fc3-2338-42bd-a0f7-90afe9dbb4b9" "dbe85fe7-f178-4280-99c5-65383b0e5799"
@@ -38585,12 +39172,10 @@
 			"a434c1e6-7351-454f-9944-c4bb83f91f06" "a499822d-e918-4499-a359-6306af990fc4"
 			"aac55e90-daf5-4d47-9743-8a8169a69872" "ac2157be-feed-413f-b760-f2b5f74834f9"
 			"acd1ec2d-5149-44b7-b064-b55ec5228cd1" "b6367b87-91b9-4aef-89fe-2fcad40f4492"
-			"b81e3f86-096f-42a1-b9f2-d01127bca880" "b94d0f5a-471c-413e-a707-b0c7a9a53ba9"
-			"b9b79730-04bc-4ede-8460-0e37a6dd4d7a" "c47a7b47-e126-40b5-ab5f-c717184d8134"
+			"b94d0f5a-471c-413e-a707-b0c7a9a53ba9" "b9b79730-04bc-4ede-8460-0e37a6dd4d7a"
 			"c6fad9a8-b7b0-47ff-984d-b998d29c04f7" "c789c08b-7f20-4459-9916-582523876a41"
 			"c93ff548-b027-4f6d-81db-8fffe021dbec" "d313c672-b1f0-4664-9f0a-16d90ba8a6ed"
 			"d3f5ae6b-d680-4d02-b624-82395f99c2d7" "d5c72660-c178-4342-bb85-9e923d4edf6b"
-			"d92fdda4-9b3c-458d-9744-a59f68d015cd" "e9927a62-dfda-4f8a-a396-f8092ad61bff"
 			"ed4e4ace-7cee-46f1-8b08-26b58edbeba3" "ee935961-ad69-44d6-b631-3a990ae27649"
 			"f2182d4b-84a1-4bee-b301-98a6d6571cfd" "f5545ab7-bd97-412b-b734-bfee83d2904f"
 			"f6db9c6e-c22e-4cf9-813a-4d48dfcde508"
@@ -38618,27 +39203,24 @@
 		(uuid "d98ef285-ffbd-45bb-8f51-b848a3a47e75")
 		(members "0a99c078-1a31-45f6-bcec-62e63c98f709" "0bbdf105-022a-4d2f-8274-7aa8b971c8c9"
 			"14332600-0acc-4dca-84c5-af747bbecd57" "1fa23c34-131a-4d09-b3c3-d12876afdd5b"
-			"21ae07c8-3f4c-4e81-9de6-134ef181d660" "25c415a6-2868-4e54-9f45-8cdbbf49725d"
-			"25fc4750-611f-4e40-ae2a-6bb717267ff0" "29fef52d-755a-480d-9111-29fd0582f1c6"
-			"38ddb184-cda8-462e-b028-a029b129c025" "3a0494ea-29e9-4603-98fa-0dc83c3be34a"
-			"4a947d35-b3db-450f-a06a-b2705c23a94e" "52528f73-f9f0-4f48-a964-c66ee6e22ac6"
-			"5581b37f-b0bc-4f88-9df4-4458307320e0" "5600e88a-2000-40d6-a38d-1b4c159ca459"
-			"59aed74f-0ecd-4e07-b76d-3a33fe261665" "63aea6c0-d109-4bf0-864a-7fd55d9dbe63"
-			"6ae49cf1-52db-496e-b34c-c9454f046ff3" "6eeedf3a-16f9-4c9f-80a2-ce14e33dd580"
-			"701c95eb-d2c9-4bcf-8fce-4d91f57e0d09" "73b23378-0ce6-4c4e-9153-670a44392a01"
+			"25c415a6-2868-4e54-9f45-8cdbbf49725d" "25fc4750-611f-4e40-ae2a-6bb717267ff0"
+			"29fef52d-755a-480d-9111-29fd0582f1c6" "38ddb184-cda8-462e-b028-a029b129c025"
+			"3a0494ea-29e9-4603-98fa-0dc83c3be34a" "4a947d35-b3db-450f-a06a-b2705c23a94e"
+			"52528f73-f9f0-4f48-a964-c66ee6e22ac6" "5581b37f-b0bc-4f88-9df4-4458307320e0"
+			"5600e88a-2000-40d6-a38d-1b4c159ca459" "59aed74f-0ecd-4e07-b76d-3a33fe261665"
+			"63aea6c0-d109-4bf0-864a-7fd55d9dbe63" "6ae49cf1-52db-496e-b34c-c9454f046ff3"
+			"6eeedf3a-16f9-4c9f-80a2-ce14e33dd580" "73b23378-0ce6-4c4e-9153-670a44392a01"
 			"7562a27f-e237-445e-815d-02f8e6c9ea3f" "8d623957-acb8-4a16-9cf7-85dae646826a"
-			"99cd4bbe-b0ff-4da9-97bf-51e9276e7229" "9e864cce-704f-4aeb-835c-c436047798b0"
-			"a0ed146a-e458-4b20-9b99-a34f8170d758" "a1eabbfc-776d-4da9-bce0-fdb21b2a03cb"
-			"a249e3a7-0529-484f-ac58-da094160b28c" "a2b792da-0658-4b64-934d-12f7f8f0d52c"
-			"a4548983-a378-46a5-a6e6-f9d35e838f79" "a5276563-7278-4f69-93c0-a59a6ad6709d"
-			"abad533f-456d-4178-8033-10251f0989ad" "aea55ce5-87f3-4dae-8ace-9e259b8cd4ef"
-			"b4141635-438f-4a52-99c7-02b37502d120" "c38f4e2f-8476-4aef-acbe-5df2e740b153"
-			"c638b993-eb28-4e62-b062-b6e9e9da79b6" "c90061fd-c02a-466a-8c2f-c987a43184ea"
-			"c9147b1e-2b8a-4a24-ac77-07fd9f03b1db" "cdbc1990-ee49-4769-b038-ee6542286d0a"
+			"99cd4bbe-b0ff-4da9-97bf-51e9276e7229" "a0ed146a-e458-4b20-9b99-a34f8170d758"
+			"a1eabbfc-776d-4da9-bce0-fdb21b2a03cb" "a249e3a7-0529-484f-ac58-da094160b28c"
+			"a2b792da-0658-4b64-934d-12f7f8f0d52c" "a4548983-a378-46a5-a6e6-f9d35e838f79"
+			"a5276563-7278-4f69-93c0-a59a6ad6709d" "abad533f-456d-4178-8033-10251f0989ad"
+			"aea55ce5-87f3-4dae-8ace-9e259b8cd4ef" "b4141635-438f-4a52-99c7-02b37502d120"
+			"c38f4e2f-8476-4aef-acbe-5df2e740b153" "c638b993-eb28-4e62-b062-b6e9e9da79b6"
+			"c90061fd-c02a-466a-8c2f-c987a43184ea" "cdbc1990-ee49-4769-b038-ee6542286d0a"
 			"cff04476-0c2e-4b63-a039-0b78f1c54b74" "e2c297d5-8049-453e-9b79-683060f76603"
-			"e496fd82-b814-4207-975a-298019280b64" "ebcab519-6f49-4009-9444-ebf4fa2a55cc"
-			"eeb5989d-f408-4c8c-8afe-0b121595d545" "f753923c-a75e-4376-aaa0-44d220db1289"
-			"f7798c8c-ac55-4355-8a00-a50ccbd96ff9"
+			"ebcab519-6f49-4009-9444-ebf4fa2a55cc" "eeb5989d-f408-4c8c-8afe-0b121595d545"
+			"f753923c-a75e-4376-aaa0-44d220db1289" "f7798c8c-ac55-4355-8a00-a50ccbd96ff9"
 		)
 	)
 	(group "Thermocouple term+amp"
@@ -38655,20 +39237,18 @@
 		(members "0335ff11-0186-44e9-8506-be6ac78e8364" "061de62f-0671-4bb6-a2b2-57d676244a06"
 			"077a516f-0b31-44d4-861e-a2be476d2aaa" "15b36f64-2e06-472a-bed2-39b72222db6a"
 			"17300465-7441-4f63-be68-52e491a2666d" "1b2008a6-87c9-422d-8480-2d6da83460fd"
-			"20d6dffb-e972-4c9f-ac5f-b710d3555ac7" "380ad5a4-fab2-43f6-a3e2-daa149e17f9b"
-			"43556866-5083-4ed2-866e-7e09b6102e58" "4970a44a-ca56-4cea-badb-f4ca50f5ee31"
-			"4f57de34-a75b-4a42-a432-50874a9e0f4b" "58c548ed-fa2f-44ec-ab17-afe397f0c134"
-			"5be6c952-a36c-458a-b028-1b51e735243b" "5be81ced-b431-4ec3-8444-82c7f8f4cd91"
-			"6be72744-8fc6-4f6c-a79d-091f4016ead6" "722f9e74-b964-40fa-a7bd-246049c2e570"
-			"7a6e6c36-d676-481c-9041-0a745f2326b5" "7b09ce44-9511-49b9-991d-4fd5810b7580"
+			"380ad5a4-fab2-43f6-a3e2-daa149e17f9b" "43556866-5083-4ed2-866e-7e09b6102e58"
+			"4970a44a-ca56-4cea-badb-f4ca50f5ee31" "4f57de34-a75b-4a42-a432-50874a9e0f4b"
+			"58c548ed-fa2f-44ec-ab17-afe397f0c134" "5be6c952-a36c-458a-b028-1b51e735243b"
+			"5be81ced-b431-4ec3-8444-82c7f8f4cd91" "6be72744-8fc6-4f6c-a79d-091f4016ead6"
+			"722f9e74-b964-40fa-a7bd-246049c2e570" "7b09ce44-9511-49b9-991d-4fd5810b7580"
 			"817ee279-d5f4-4783-b4e3-050d0c80459a" "83b66a2c-a883-4d75-a387-f9dfab5eea37"
-			"842989ad-4dbc-46b6-8fe4-ce28bf9d9ba9" "8c7a2829-b0c7-40a0-8a32-8436ec6868b1"
-			"8f846e90-964a-4cee-a46b-1686b6ca8914" "9335a763-34ef-4e8b-85a0-5aa0a2eced7d"
-			"a2653e5d-187c-4f11-88c4-c1bcd1bfefb2" "a5e9001e-5228-48d1-8103-89baa88b0111"
-			"a98e947a-e11d-400c-a570-f9f965e9d142" "ad5a2afc-c69a-4138-aa2b-2b34c2251009"
-			"ae408b9b-14e0-42ab-8231-ef243c3e2551" "b7a99845-0185-4192-a462-434829dbd833"
-			"b8a83599-3547-41f6-a580-3660597dc95f" "c06fb016-f4cb-419f-9eb0-5f8cff2eaefe"
-			"c238d2ca-3f0f-494f-afcb-7f344fcb0f7b" "c71ff2ee-9fa8-4334-b406-eb383f23c2dc"
+			"842989ad-4dbc-46b6-8fe4-ce28bf9d9ba9" "8f846e90-964a-4cee-a46b-1686b6ca8914"
+			"9335a763-34ef-4e8b-85a0-5aa0a2eced7d" "a2653e5d-187c-4f11-88c4-c1bcd1bfefb2"
+			"a5e9001e-5228-48d1-8103-89baa88b0111" "a98e947a-e11d-400c-a570-f9f965e9d142"
+			"ad5a2afc-c69a-4138-aa2b-2b34c2251009" "ae408b9b-14e0-42ab-8231-ef243c3e2551"
+			"b7a99845-0185-4192-a462-434829dbd833" "b8a83599-3547-41f6-a580-3660597dc95f"
+			"c06fb016-f4cb-419f-9eb0-5f8cff2eaefe" "c238d2ca-3f0f-494f-afcb-7f344fcb0f7b"
 			"d04b5bf9-d98d-4eb5-9f31-83625627bbdc" "d75dff81-3f81-4184-8ef7-ddb3467f4e82"
 			"d7f0e031-f93c-4b55-99bd-5bc4e277f112" "da615e56-452e-42c4-899c-26f39b3db8c1"
 			"db24cc45-e89a-4c4d-8297-f7884f5ce67e" "db45008a-86f5-4e31-b648-68df86843977"
