@@ -7952,6 +7952,406 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "MSD-4-A:MSD-4-A"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -10.16 21.082 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "MSD-4-A"
+				(at -10.16 -30.48 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "MSD-4-A:CUI_MSD-4-A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/MSD-4-A_Same_Sky.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "Micro SD Card Connector, 9 Positions, Connector and Ejector, Push In, Auto Eject Out, Surface Mount, 1.8 mm Height Above Board, Gold Flash"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/MSD-4-A_Same_Sky.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Same Sky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "2.00mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "MSD-4-A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "1.0"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/MSD-4-A/Same+Sky/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "MSD-4-A_0_0"
+				(rectangle
+					(start -10.16 -27.94)
+					(end 10.16 20.32)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -2.54 0)
+					(length 5.08)
+					(name "DAT2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -5.08 0)
+					(length 5.08)
+					(name "CD/DAT3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 7.62 0)
+					(length 5.08)
+					(name "CMD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 17.78 0)
+					(length 5.08)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at -15.24 12.7 0)
+					(length 5.08)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 -15.24 0)
+					(length 5.08)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 2.54 0)
+					(length 5.08)
+					(name "DAT0"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 0 0)
+					(length 5.08)
+					(name "DAT1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -10.16 0)
+					(length 5.08)
+					(name "CD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "CD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 -17.78 0)
+					(length 5.08)
+					(name "COVER_GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 -20.32 0)
+					(length 5.08)
+					(name "COVER_GND__1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 -22.86 0)
+					(length 5.08)
+					(name "COVER_GND__2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 -25.4 0)
+					(length 5.08)
+					(name "COVER_GND__3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PCM_SparkFun-Capacitor:0.1uF_0402_16V_10%"
 			(pin_numbers
 				(hide yes)
@@ -8128,350 +8528,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "PCM_SparkFun-Connector:microSD_PushPush"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -6.35 15.24 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "microSD"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "PCM_SparkFun-Connector:microSD_External_Pin"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://cdn.sparkfun.com/assets/a/d/6/0/8/microSD_Datasheet_msd-1-a.pdf"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Micro SD socket External Pin"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PROD_ID" "CONN-16110"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "SparkFun connector SD microsd"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "microSD*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "microSD_PushPush_1_1"
-				(rectangle
-					(start -6.35 13.97)
-					(end 6.35 -11.43)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin bidirectional line
-					(at -8.89 7.62 0)
-					(length 2.54)
-					(name "DAT2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -8.89 10.16 0)
-					(length 2.54)
-					(name "DAT3/CD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -8.89 -2.54 0)
-					(length 2.54)
-					(name "CMD/SDI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -8.89 12.7 0)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -8.89 0 0)
-					(length 2.54)
-					(name "CLK/SCK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -8.89 -10.16 0)
-					(length 2.54)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -8.89 2.54 0)
-					(length 2.54)
-					(name "DAT0/SDO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -8.89 5.08 0)
-					(length 2.54)
-					(name "DAT1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -8.89 -5.08 0)
-					(length 2.54)
-					(name "~{DET}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -8.89 -7.62 0)
-					(length 2.54)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 2.54 -8.89 90)
-					(length 2.54)
-					(hide yes)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 3.81 -8.89 90)
-					(length 2.54)
-					(hide yes)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 5.08 -8.89 90)
-					(length 2.54)
-					(hide yes)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -10834,6 +10890,12 @@
 		(uuid "1ef2d742-fff9-4b46-a537-9c3afff8b0e2")
 	)
 	(junction
+		(at 473.71 226.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f65cfaf-5c4f-423b-a79b-109a439e755c")
+	)
+	(junction
 		(at 190.5 281.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10844,6 +10906,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2504c626-a896-416f-8a36-d0328d9a9fae")
+	)
+	(junction
+		(at 473.71 233.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "264c7150-6f72-4368-8c66-f21979397940")
 	)
 	(junction
 		(at 54.61 345.44)
@@ -10882,12 +10950,6 @@
 		(uuid "2d144e82-e33a-453c-ba41-0b420cb33ae7")
 	)
 	(junction
-		(at 485.14 222.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2eab6320-5688-4dab-9296-b5c1e07dfb5e")
-	)
-	(junction
 		(at 62.23 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10898,6 +10960,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "33937014-d803-4a0c-8183-9d6c53a3dad2")
+	)
+	(junction
+		(at 501.65 262.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3491388d-db2e-471f-a757-9c34298d002e")
 	)
 	(junction
 		(at 64.77 41.91)
@@ -10928,6 +10996,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3a59098e-7a06-42c2-9058-0125fd5151a6")
+	)
+	(junction
+		(at 473.71 231.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b8380b1-7783-43ea-b380-a6b7bb1104ca")
 	)
 	(junction
 		(at 240.03 257.81)
@@ -10984,6 +11058,12 @@
 		(uuid "4d965b14-5238-484e-888b-f197610315ca")
 	)
 	(junction
+		(at 473.71 238.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "502c4887-e9b0-4437-a57e-adcbf2de88a5")
+	)
+	(junction
 		(at 270.51 256.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11008,28 +11088,22 @@
 		(uuid "575f8771-789d-4203-b920-ad2ed3cc33df")
 	)
 	(junction
-		(at 494.03 222.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5b58485f-bdda-43e2-b9cc-50653ccdd788")
-	)
-	(junction
 		(at 54.61 340.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5be81ced-b431-4ec3-8444-82c7f8f4cd91")
 	)
 	(junction
+		(at 473.71 236.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e007cdb-4757-4d6c-a038-475888cd633f")
+	)
+	(junction
 		(at 255.27 195.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e9ce5fc-e098-4788-b1d1-72e3f42f8f91")
-	)
-	(junction
-		(at 485.14 232.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5ec1df50-90c4-4b2e-8f9b-8fd92b3ea157")
 	)
 	(junction
 		(at 224.79 104.14)
@@ -11080,16 +11154,34 @@
 		(uuid "6eeedf3a-16f9-4c9f-80a2-ce14e33dd580")
 	)
 	(junction
+		(at 501.65 251.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "720d7593-6326-4859-8fe9-cc9c68bc700a")
+	)
+	(junction
 		(at 60.96 341.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "722f9e74-b964-40fa-a7bd-246049c2e570")
 	)
 	(junction
+		(at 477.52 208.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "734b6747-9883-476b-ad86-ffd89a41e7a5")
+	)
+	(junction
 		(at 62.23 278.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7562a27f-e237-445e-815d-02f8e6c9ea3f")
+	)
+	(junction
+		(at 501.65 254)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "757c1699-c304-4662-9b17-5efae62ae57c")
 	)
 	(junction
 		(at 175.26 245.11)
@@ -11108,12 +11200,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7cbff139-c7f3-4ce3-9aff-344f15febc08")
-	)
-	(junction
-		(at 494.03 214.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "805fb9c6-4a7d-43de-b2eb-ed60e68b0340")
 	)
 	(junction
 		(at 55.88 245.11)
@@ -11146,18 +11232,6 @@
 		(uuid "88555395-cf57-4e1f-b972-c66df19c5f48")
 	)
 	(junction
-		(at 506.73 222.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "88b07b85-23c2-45c4-b940-80bcf0bb6a82")
-	)
-	(junction
-		(at 485.14 224.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8e040ead-cfb4-45b8-a4cd-0a5a3b01e69e")
-	)
-	(junction
 		(at 266.7 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11170,10 +11244,16 @@
 		(uuid "9107fff4-64b1-4b6e-affe-d0a6d461ac76")
 	)
 	(junction
-		(at 485.14 227.33)
+		(at 501.65 259.08)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "914de180-77f8-41a8-a54e-4e60a38b7f88")
+		(uuid "9172cd75-926a-44bb-8848-dc4251d77ba8")
+	)
+	(junction
+		(at 494.03 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "956f3ea6-df9b-4407-a3f5-16332286be61")
 	)
 	(junction
 		(at 82.55 53.34)
@@ -11182,16 +11262,16 @@
 		(uuid "95a2025f-55ee-48d9-bddc-9b29a97bd34e")
 	)
 	(junction
+		(at 477.52 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "976f9134-e350-4e6f-98ae-9f32a9938539")
+	)
+	(junction
 		(at 232.41 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "998aca11-6c45-4bdd-8227-63f6898b8f25")
-	)
-	(junction
-		(at 485.14 229.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "99c87154-341a-44d6-8126-91a482cb9eae")
 	)
 	(junction
 		(at 78.74 378.46)
@@ -11338,6 +11418,12 @@
 		(uuid "c69016ee-9705-4859-8bfe-6ddb2a64a9c6")
 	)
 	(junction
+		(at 473.71 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6fa850b-e1ce-460c-b6cb-4172ab4fb233")
+	)
+	(junction
 		(at 78.74 401.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11446,6 +11532,12 @@
 		(uuid "e75ede2a-0803-4164-887f-b88b74b08f80")
 	)
 	(junction
+		(at 501.65 256.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ea31a16f-0805-4202-b876-983914bab5f1")
+	)
+	(junction
 		(at 275.59 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11462,12 +11554,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed9db26a-48c4-4353-97e8-2598cbe5858c")
-	)
-	(junction
-		(at 509.27 245.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ef995c0c-a2fb-4b2b-9355-6c927813f1f0")
 	)
 	(junction
 		(at 63.5 93.98)
@@ -11827,6 +11913,16 @@
 	)
 	(wire
 		(pts
+			(xy 473.71 231.14) (xy 473.71 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f05f80a-8f20-460f-b44c-2edfd1a05280")
+	)
+	(wire
+		(pts
 			(xy 58.42 394.97) (xy 58.42 393.7)
 		)
 		(stroke
@@ -11854,16 +11950,6 @@
 			(type default)
 		)
 		(uuid "10423aa7-9542-482f-9606-68581796b7b6")
-	)
-	(wire
-		(pts
-			(xy 509.27 245.11) (xy 509.27 247.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10ac48c2-ae25-405a-a562-04216bcd57f9")
 	)
 	(wire
 		(pts
@@ -11987,16 +12073,6 @@
 	)
 	(wire
 		(pts
-			(xy 485.14 224.79) (xy 485.14 227.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19aa00c3-7fa6-4bc3-96fd-cab8a74771ac")
-	)
-	(wire
-		(pts
 			(xy 248.92 29.21) (xy 248.92 43.18)
 		)
 		(stroke
@@ -12067,6 +12143,16 @@
 	)
 	(wire
 		(pts
+			(xy 473.71 236.22) (xy 473.71 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23b3cd07-4bc2-4f7d-9e7e-b6b72a6591c9")
+	)
+	(wire
+		(pts
 			(xy 62.23 232.41) (xy 62.23 241.3)
 		)
 		(stroke
@@ -12084,16 +12170,6 @@
 			(type default)
 		)
 		(uuid "23fd3b85-9d6d-4fbb-8a45-8df2e6359540")
-	)
-	(wire
-		(pts
-			(xy 492.76 229.87) (xy 509.27 229.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2426a249-d125-4730-8c50-4830db93088a")
 	)
 	(wire
 		(pts
@@ -12164,6 +12240,16 @@
 			(type default)
 		)
 		(uuid "25cc5e7b-4943-4f16-a117-01934aaa26ba")
+	)
+	(wire
+		(pts
+			(xy 481.33 226.06) (xy 501.65 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25e3d79f-88de-45a4-881c-bb304f1c583b")
 	)
 	(wire
 		(pts
@@ -12467,16 +12553,6 @@
 	)
 	(wire
 		(pts
-			(xy 492.76 227.33) (xy 509.27 227.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37fbf08d-56ee-4972-85c2-b5bcfd0c0fae")
-	)
-	(wire
-		(pts
 			(xy 91.44 339.09) (xy 100.33 339.09)
 		)
 		(stroke
@@ -12517,6 +12593,16 @@
 	)
 	(wire
 		(pts
+			(xy 481.33 236.22) (xy 501.65 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b3a4ded-c4bb-4010-ac13-86dcec088721")
+	)
+	(wire
+		(pts
 			(xy 236.22 106.68) (xy 236.22 105.41)
 		)
 		(stroke
@@ -12554,16 +12640,6 @@
 			(type default)
 		)
 		(uuid "3cb929e3-dfdb-476e-a578-dfec5934fa7e")
-	)
-	(wire
-		(pts
-			(xy 492.76 224.79) (xy 509.27 224.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ce24fc5-cbac-436d-88d6-212f3875dd02")
 	)
 	(wire
 		(pts
@@ -12644,6 +12720,16 @@
 			(type default)
 		)
 		(uuid "42ce9a43-8e54-42d6-b6f8-7fc0e8bb846d")
+	)
+	(wire
+		(pts
+			(xy 473.71 233.68) (xy 473.71 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45161247-c3c1-409d-b1f1-3346709ebea2")
 	)
 	(wire
 		(pts
@@ -12787,6 +12873,16 @@
 	)
 	(wire
 		(pts
+			(xy 473.71 238.76) (xy 473.71 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bdff7af-b72d-4e45-bca5-cecb94eed5c3")
+	)
+	(wire
+		(pts
 			(xy 261.62 130.81) (xy 266.7 130.81)
 		)
 		(stroke
@@ -12817,16 +12913,6 @@
 	)
 	(wire
 		(pts
-			(xy 485.14 229.87) (xy 485.14 232.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f6b8461-5e33-4402-a277-9e139f43e9c4")
-	)
-	(wire
-		(pts
 			(xy 72.39 100.33) (xy 72.39 102.87)
 		)
 		(stroke
@@ -12844,16 +12930,6 @@
 			(type default)
 		)
 		(uuid "50320ab0-2372-4a11-af60-f3139ed24310")
-	)
-	(wire
-		(pts
-			(xy 506.73 240.03) (xy 509.27 240.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51383131-ffc6-4ce8-aa1b-0df60515f09b")
 	)
 	(wire
 		(pts
@@ -12914,6 +12990,26 @@
 			(type default)
 		)
 		(uuid "539a304f-cbf4-469a-a510-6db8563243e4")
+	)
+	(wire
+		(pts
+			(xy 501.65 259.08) (xy 501.65 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53e0f072-2a13-421f-8bb2-78cbdbda311f")
+	)
+	(wire
+		(pts
+			(xy 477.52 208.28) (xy 494.03 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "553e5fca-6df4-408f-b1fc-75df5d5e34b8")
 	)
 	(wire
 		(pts
@@ -13014,6 +13110,16 @@
 			(type default)
 		)
 		(uuid "5aa4a0be-bac7-48a9-a544-9ed082b82c1c")
+	)
+	(wire
+		(pts
+			(xy 501.65 251.46) (xy 501.65 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b3b12f4-d1af-45c2-9395-19114f123934")
 	)
 	(wire
 		(pts
@@ -13174,6 +13280,16 @@
 			(type default)
 		)
 		(uuid "6440e95b-4aac-4ecc-83fa-85f328e5a9f1")
+	)
+	(wire
+		(pts
+			(xy 497.84 220.98) (xy 501.65 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64e79620-c7bb-4920-8869-62e38d75aeae")
 	)
 	(wire
 		(pts
@@ -13437,16 +13553,6 @@
 	)
 	(wire
 		(pts
-			(xy 485.14 227.33) (xy 485.14 229.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7611d13b-7f0e-42e1-b61c-e65b2af2797b")
-	)
-	(wire
-		(pts
 			(xy 181.61 281.94) (xy 190.5 281.94)
 		)
 		(stroke
@@ -13514,16 +13620,6 @@
 			(type default)
 		)
 		(uuid "79e9d3e3-9d36-4b0b-b71b-95388c7603f7")
-	)
-	(wire
-		(pts
-			(xy 506.73 234.95) (xy 509.27 234.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a1084e0-0cd3-4297-93b0-473b924f9509")
 	)
 	(wire
 		(pts
@@ -13737,16 +13833,6 @@
 	)
 	(wire
 		(pts
-			(xy 485.14 232.41) (xy 485.14 237.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89de30b3-0b02-4c29-89be-cef4889171e9")
-	)
-	(wire
-		(pts
 			(xy 81.28 77.47) (xy 81.28 83.82)
 		)
 		(stroke
@@ -13807,13 +13893,13 @@
 	)
 	(wire
 		(pts
-			(xy 494.03 222.25) (xy 506.73 222.25)
+			(xy 481.33 238.76) (xy 501.65 238.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8b8f7ec5-b06c-4a18-a489-e6345c5b321f")
+		(uuid "8b2f3964-5e23-44f8-adcf-1d8773fffd57")
 	)
 	(wire
 		(pts
@@ -14137,6 +14223,26 @@
 	)
 	(wire
 		(pts
+			(xy 501.65 254) (xy 501.65 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cda30d2-ebff-49a8-a4c2-fa44663ef560")
+	)
+	(wire
+		(pts
+			(xy 474.98 208.28) (xy 477.52 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ede6f41-f43a-4fe6-8dcc-2b74d08f5215")
+	)
+	(wire
+		(pts
 			(xy 166.37 107.95) (xy 177.8 107.95)
 		)
 		(stroke
@@ -14237,16 +14343,6 @@
 	)
 	(wire
 		(pts
-			(xy 492.76 237.49) (xy 509.27 237.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a459a74a-2252-4e46-b051-892034458c17")
-	)
-	(wire
-		(pts
 			(xy 81.28 100.33) (xy 81.28 106.68)
 		)
 		(stroke
@@ -14324,16 +14420,6 @@
 			(type default)
 		)
 		(uuid "a75f4d37-a9ef-4013-8aae-7bb8ba583f8e")
-	)
-	(wire
-		(pts
-			(xy 485.14 222.25) (xy 485.14 224.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a767f36c-fdd5-4839-a8fb-42893edb8391")
 	)
 	(wire
 		(pts
@@ -14487,6 +14573,16 @@
 	)
 	(wire
 		(pts
+			(xy 501.65 262.89) (xy 501.65 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0d324b1-bece-4662-905f-b413c8639ef4")
+	)
+	(wire
+		(pts
 			(xy 72.39 189.23) (xy 62.23 189.23)
 		)
 		(stroke
@@ -14494,6 +14590,16 @@
 			(type default)
 		)
 		(uuid "b139598d-3dff-4b01-8180-49f355ad350b")
+	)
+	(wire
+		(pts
+			(xy 481.33 243.84) (xy 501.65 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b20e648e-6762-47ec-b0d8-bce0ad9ba04d")
 	)
 	(wire
 		(pts
@@ -14637,6 +14743,16 @@
 	)
 	(wire
 		(pts
+			(xy 473.71 215.9) (xy 473.71 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbc52821-4094-4ac0-b974-289f43bf083a")
+	)
+	(wire
+		(pts
 			(xy 173.99 186.69) (xy 185.42 186.69)
 		)
 		(stroke
@@ -14744,16 +14860,6 @@
 			(type default)
 		)
 		(uuid "bf8a184e-b5f5-49b9-b787-c2e953430a01")
-	)
-	(wire
-		(pts
-			(xy 485.14 222.25) (xy 494.03 222.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf9e435a-a889-4e6d-a77b-63ac3a4a6463")
 	)
 	(wire
 		(pts
@@ -14924,16 +15030,6 @@
 			(type default)
 		)
 		(uuid "c7404728-2a57-49e9-a29a-0568b00edc68")
-	)
-	(wire
-		(pts
-			(xy 485.14 214.63) (xy 494.03 214.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c77d5b07-47b9-4140-a4b1-260d34ba7dfe")
 	)
 	(wire
 		(pts
@@ -15117,6 +15213,16 @@
 	)
 	(wire
 		(pts
+			(xy 501.65 248.92) (xy 501.65 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d274e83b-4aff-48a0-9854-cac2be742ada")
+	)
+	(wire
+		(pts
 			(xy 104.14 44.45) (xy 111.76 44.45)
 		)
 		(stroke
@@ -15214,16 +15320,6 @@
 			(type default)
 		)
 		(uuid "d8855509-8090-4541-9da8-3c19f2aae8db")
-	)
-	(wire
-		(pts
-			(xy 492.76 232.41) (xy 509.27 232.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d886e137-a694-46ed-81d8-5c4c6d1c7e0a")
 	)
 	(wire
 		(pts
@@ -15377,6 +15473,16 @@
 	)
 	(wire
 		(pts
+			(xy 477.52 215.9) (xy 494.03 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddc409a5-fafa-4c5b-a08d-cfe8c385fda8")
+	)
+	(wire
+		(pts
 			(xy 246.38 130.81) (xy 246.38 133.35)
 		)
 		(stroke
@@ -15427,13 +15533,13 @@
 	)
 	(wire
 		(pts
-			(xy 509.27 242.57) (xy 509.27 245.11)
+			(xy 472.44 215.9) (xy 473.71 215.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dfdac05d-ac04-4df4-aea2-d85f8f6cbada")
+		(uuid "e0b36e8b-3d6d-4e6f-a3d0-6d3c4fe0e57d")
 	)
 	(wire
 		(pts
@@ -15487,16 +15593,6 @@
 	)
 	(wire
 		(pts
-			(xy 494.03 214.63) (xy 506.73 214.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e458008d-665f-4457-a751-9198df819abb")
-	)
-	(wire
-		(pts
 			(xy 80.01 270.51) (xy 80.01 275.59)
 		)
 		(stroke
@@ -15504,6 +15600,16 @@
 			(type default)
 		)
 		(uuid "e496fd82-b814-4207-975a-298019280b64")
+	)
+	(wire
+		(pts
+			(xy 473.71 215.9) (xy 477.52 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4b069ec-6b49-4ba7-97ff-0ea85919ca0d")
 	)
 	(wire
 		(pts
@@ -15627,6 +15733,16 @@
 	)
 	(wire
 		(pts
+			(xy 481.33 231.14) (xy 501.65 231.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb690c88-1990-473a-b0f5-43b2a7586dae")
+	)
+	(wire
+		(pts
 			(xy 104.14 44.45) (xy 104.14 60.96)
 		)
 		(stroke
@@ -15707,16 +15823,6 @@
 	)
 	(wire
 		(pts
-			(xy 506.73 222.25) (xy 509.27 222.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef23b84b-08b0-48f9-9f75-a03306c03984")
-	)
-	(wire
-		(pts
 			(xy 64.77 30.48) (xy 64.77 33.02)
 		)
 		(stroke
@@ -15734,6 +15840,16 @@
 			(type default)
 		)
 		(uuid "efe2d7ae-959c-4559-9776-74162a0e581f")
+	)
+	(wire
+		(pts
+			(xy 501.65 256.54) (xy 501.65 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efe55d8c-d88e-4412-a69b-d7457865c73d")
 	)
 	(wire
 		(pts
@@ -15837,6 +15953,16 @@
 	)
 	(wire
 		(pts
+			(xy 473.71 226.06) (xy 473.71 231.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7477cab-e9e1-451b-9a07-effff9f360ee")
+	)
+	(wire
+		(pts
 			(xy 101.6 289.56) (xy 101.6 306.07)
 		)
 		(stroke
@@ -15894,6 +16020,26 @@
 			(type default)
 		)
 		(uuid "fb794a64-6946-4751-8389-bd37b530b843")
+	)
+	(wire
+		(pts
+			(xy 494.03 215.9) (xy 501.65 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb8fa6b6-ee71-4b30-8ba9-8e4cd57069ab")
+	)
+	(wire
+		(pts
+			(xy 481.33 233.68) (xy 501.65 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbb5b72d-ed8b-49e3-be17-b00dc9316b67")
 	)
 	(wire
 		(pts
@@ -16015,6 +16161,16 @@
 		)
 		(uuid "03eb0d00-3244-428a-a415-643688a2dd81")
 	)
+	(label "SD_D1"
+		(at 497.84 233.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "11730395-1285-4a97-8bda-27c2d747a583")
+	)
 	(label "~{T_ADC_CS}"
 		(at 447.04 57.15 0)
 		(effects
@@ -16115,15 +16271,35 @@
 		)
 		(uuid "502607ef-bb0e-4250-8dba-4599d96a9dd8")
 	)
-	(label "SD_D2"
-		(at 509.27 227.33 180)
+	(label "SD_D3"
+		(at 497.84 238.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "534652f0-e0f9-44f8-9eef-d068f9dd6399")
+		(uuid "5503bccf-3708-4180-9092-23eb256233ca")
+	)
+	(label "SD_D0"
+		(at 497.84 231.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "62a5ae16-6a7d-4aa9-ad34-23d77fa9dd83")
+	)
+	(label "SD_CMD"
+		(at 497.84 226.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "65ae667c-ffd6-4ba5-8ed3-7281a0afc3d7")
 	)
 	(label "LC_SIG-"
 		(at 275.59 49.53 90)
@@ -16185,15 +16361,15 @@
 		)
 		(uuid "71dbf403-96ff-439c-a592-a5a75ca3dc15")
 	)
-	(label "SD_CMD"
-		(at 509.27 237.49 180)
+	(label "SD_D2"
+		(at 497.84 236.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "7218258e-1322-406d-a5c2-8c725507b736")
+		(uuid "730868ac-b908-4dc8-ba02-3552363cc4ea")
 	)
 	(label "SD_D1"
 		(at 447.04 156.21 0)
@@ -16285,36 +16461,6 @@
 		)
 		(uuid "aa42fbc3-0989-4ba6-a49e-136d31d357b2")
 	)
-	(label "SD_D0"
-		(at 509.27 232.41 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ab54ee73-298f-4c19-a3b7-02170cf292c9")
-	)
-	(label "SD_D3"
-		(at 509.27 224.79 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b2525f15-0219-4773-b66f-0c0a3a97b21f")
-	)
-	(label "SD_DET"
-		(at 506.7866 240.03 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b3eeb349-d44b-44db-82a4-3cda78acf17d")
-	)
 	(label "LC_EXC+"
 		(at 232.41 58.42 90)
 		(effects
@@ -16364,16 +16510,6 @@
 			(justify left bottom)
 		)
 		(uuid "c13bbc6c-ddc2-4ac5-ad0e-022842919475")
-	)
-	(label "SD_CLK"
-		(at 506.73 234.95 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c16258b4-2b43-42d1-93fd-d2b5e5c5efa8")
 	)
 	(label "SD_D0"
 		(at 447.04 153.67 0)
@@ -16435,6 +16571,16 @@
 		)
 		(uuid "c9f46fbb-481c-494e-8184-db836f103ddb")
 	)
+	(label "SD_DET"
+		(at 497.84 243.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d194c05f-2fcb-412c-982c-48815ea7d3b5")
+	)
 	(label "~{PTLC_ADC_CS}"
 		(at 447.04 120.65 0)
 		(effects
@@ -16454,16 +16600,6 @@
 			(justify right bottom)
 		)
 		(uuid "d6c32868-688e-40b0-9f90-a5a9ab40b338")
-	)
-	(label "SD_D1"
-		(at 509.27 229.87 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "db1b0079-77bd-4fff-b79f-eca4eb67105c")
 	)
 	(label "PTLC_ADC_MISO"
 		(at 447.04 125.73 0)
@@ -16564,6 +16700,16 @@
 			(justify left bottom)
 		)
 		(uuid "fa56c920-db31-4f9e-a2f0-8b4df5c1c80f")
+	)
+	(label "SD_CLK"
+		(at 497.84 220.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fcf78647-e58f-4e1f-8c80-ed4e07ab4d52")
 	)
 	(label "T_ADC_MISO"
 		(at 184.15 64.77 0)
@@ -16685,7 +16831,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 224.79 69.5452 0)
 			(hide yes)
 			(show_name no)
@@ -16696,7 +16842,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 220.98 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -16870,7 +17016,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 269.24 67.6148 0)
 			(hide yes)
 			(show_name no)
@@ -16881,7 +17027,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 265.43 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -16972,7 +17118,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 69.85 364.49 0)
 			(hide yes)
 			(show_name no)
@@ -17054,85 +17200,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 485.14 222.25 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "044c1ae2-1f37-4c0f-8156-9e522260316c")
-		(property "Reference" "#PWR093"
-			(at 488.95 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 481.33 222.2499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 485.14 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 485.14 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 485.14 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "328d8398-b93c-4b98-ad1b-8bb2c833f55b")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "#PWR093")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDA")
 		(at 201.93 142.24 0)
 		(unit 1)
@@ -17205,84 +17272,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 509.27 247.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "054f0af4-8142-4e76-baa4-65c16162427d")
-		(property "Reference" "#PWR095"
-			(at 509.27 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 509.27 252.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 509.27 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 509.27 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 509.27 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5476c7ee-ae94-4dc8-b76d-d9cd248b42cd")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -17400,7 +17389,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 90.17 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -17515,7 +17504,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 60.96 336.55 0)
 			(hide yes)
 			(show_name no)
@@ -17793,7 +17782,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 64.77 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -17985,7 +17974,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 245.11 41.402 90)
 			(hide yes)
 			(show_name no)
@@ -17996,7 +17985,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 245.11 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -18086,7 +18075,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 189.5348 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -18097,7 +18086,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 190.5 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -18265,7 +18254,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 60.452 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -18357,7 +18346,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 151.4348 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -18368,7 +18357,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 152.4 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -18616,7 +18605,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 64.77 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -18777,106 +18766,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 488.95 224.79 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "14ab166c-73c6-48bb-86fc-f463a888c37a")
-		(property "Reference" "R37"
-			(at 484.124 223.266 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 494.538 223.266 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 488.95 223.012 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 488.95 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 488.95 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 480.314 223.266 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 498.602 223.266 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5bc9cf82-6d75-4541-9a24-1dd2c78ae2cb")
-		)
-		(pin "1"
-			(uuid "e0263a5a-c775-4093-9ac4-e55f892dc5e8")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 78.74 354.33 0)
 		(unit 1)
@@ -18989,7 +18878,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 253.492 210.82 90)
 			(hide yes)
 			(show_name no)
@@ -19000,7 +18889,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 255.27 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -19250,7 +19139,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 253.492 190.5 90)
 			(hide yes)
 			(show_name no)
@@ -19261,7 +19150,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 255.27 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -19353,7 +19242,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 223.8248 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -19364,7 +19253,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 224.79 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -19455,7 +19344,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 62.23 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -19622,106 +19511,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 488.95 227.33 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "207baff9-633a-45f1-ab40-4f03a4a9e1da")
-		(property "Reference" "R38"
-			(at 484.124 225.806 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 494.538 225.806 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 488.95 225.552 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 488.95 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 488.95 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 480.314 225.806 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 498.602 225.806 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "20aecfe4-8510-4077-80e6-f761f4f6b20a")
-		)
-		(pin "1"
-			(uuid "aaaf41a0-53af-4630-9016-af3c2f95742e")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -20092,7 +19881,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 60.452 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -20262,7 +20051,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 269.5448 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -20273,7 +20062,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 270.51 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -20521,7 +20310,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 72.39 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -20714,7 +20503,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 62.23 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -20997,7 +20786,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 236.22 202.2348 0)
 			(hide yes)
 			(show_name no)
@@ -21008,7 +20797,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 232.41 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -21099,7 +20888,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 63.5 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -21390,7 +21179,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 69.85 417.83 0)
 			(hide yes)
 			(show_name no)
@@ -21661,7 +21450,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 241.808 262.89 90)
 			(hide yes)
 			(show_name no)
@@ -21672,7 +21461,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 240.03 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -21918,7 +21707,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 220.98 254.3048 0)
 			(hide yes)
 			(show_name no)
@@ -21929,7 +21718,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 217.17 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -22099,7 +21888,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 211.7852 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -22110,7 +21899,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 210.82 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -22592,7 +22381,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 253.492 200.66 90)
 			(hide yes)
 			(show_name no)
@@ -22603,7 +22392,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 255.27 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -23032,7 +22821,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 250.698 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -23043,7 +22832,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 248.92 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -23214,7 +23003,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 277.1648 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -23225,7 +23014,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 278.13 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -23283,6 +23072,107 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 477.52 212.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "40af1296-8e74-43b4-95e8-9432efa90ddd")
+		(property "Reference" "C72"
+			(at 480.06 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10 uF"
+			(at 480.06 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 478.4852 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
+			(at 477.52 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 477.52 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 471.932 213.106 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "6.3V"
+			(at 471.678 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8de098bb-6509-4cb0-9492-ebcb83038885")
+		)
+		(pin "2"
+			(uuid "c4dcc87e-f420-4dde-b7e7-477296154007")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "C72")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 222.25 203.2 90)
 		(mirror x)
@@ -23315,7 +23205,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 222.25 201.422 90)
 			(hide yes)
 			(show_name no)
@@ -23326,7 +23216,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 222.25 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -23809,7 +23699,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 62.23 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -23885,107 +23775,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 506.73 218.44 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4a6b9acc-c77b-4eb4-804e-7e0ac1a0f442")
-		(property "Reference" "C71"
-			(at 502.92 219.7101 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 502.92 217.1701 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 505.7648 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 506.73 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 506.73 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "6.3V"
-			(at 501.142 221.996 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 500.888 214.884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "27cd9757-ab63-4067-a4d5-f9591b5f77ca")
-		)
-		(pin "2"
-			(uuid "e3e7edf2-f679-433e-8040-6956de4c2df8")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "C71")
 					(unit 1)
 				)
 			)
@@ -24123,7 +23912,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 60.96 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -24238,7 +24027,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 63.5 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -24431,7 +24220,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 167.3352 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -24442,7 +24231,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 166.37 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -24578,106 +24367,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 488.95 232.41 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "534b813d-67e9-4b3a-9d52-c824efc9cef9")
-		(property "Reference" "R40"
-			(at 484.124 230.886 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 494.538 230.886 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 488.95 230.632 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 488.95 232.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 488.95 232.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 480.314 230.886 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 498.602 230.886 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "574f8c02-522c-4d37-ab25-b19198e7eb8c")
-		)
-		(pin "1"
-			(uuid "aa533c78-99c2-4701-9f9b-0d94034926e8")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Regulator_Linear:TLV1117-33")
 		(at 200.66 281.94 0)
 		(unit 1)
@@ -24795,7 +24484,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 277.368 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -24806,7 +24495,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 275.59 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -24898,7 +24587,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 59.182 347.98 0)
 			(hide yes)
 			(show_name no)
@@ -25069,7 +24758,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 86.36 392.43 0)
 			(hide yes)
 			(show_name no)
@@ -25543,6 +25232,105 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 477.52 231.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5f6f7517-0656-4b6b-9f60-505bf5836e9c")
+		(property "Reference" "R38"
+			(at 471.424 230.124 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 482.6 230.124 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 477.52 232.918 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 477.52 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 477.52 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 486.664 230.124 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 467.36 230.124 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bd085e62-a43a-4e85-80c4-1afc4fb083b6")
+		)
+		(pin "1"
+			(uuid "e534bf07-797a-4f71-a770-d7c6071157b0")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 499.11 100.33 270)
 		(unit 1)
 		(body_style 1)
@@ -25573,7 +25361,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 499.11 98.552 90)
 			(hide yes)
 			(show_name no)
@@ -25584,7 +25372,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 499.11 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -25616,6 +25404,185 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 494.03 212.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63809554-74c7-4775-ae86-a21a9e615006")
+		(property "Reference" "C71"
+			(at 496.57 211.074 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1 uF"
+			(at 496.57 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 494.9952 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
+			(at 494.03 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 494.03 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 489.458 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "6.3V"
+			(at 489.458 211.074 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "963c7f95-fde5-4bb3-ab1b-85a2a68464cb")
+		)
+		(pin "1"
+			(uuid "0210a954-11c1-4db1-a8f0-8eabbaf81344")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "C71")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 501.65 262.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6506c8fa-9adc-4eb4-8744-cbb60c790a6e")
+		(property "Reference" "#PWR093"
+			(at 501.65 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 501.65 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 501.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 501.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 501.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1f90a84-4180-426c-83ed-d4c56c81be7b")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -25732,7 +25699,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 256.8448 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -25743,7 +25710,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 257.81 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -25795,107 +25762,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 494.03 218.44 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "69de2912-6f15-42bf-904c-2d229b3cfb06")
-		(property "Reference" "C72"
-			(at 490.22 219.7101 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 490.22 217.1701 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 493.0648 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 494.03 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 494.03 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "6.3V"
-			(at 488.442 221.996 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 488.188 214.884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0ef6bc77-5fb4-47ee-b69e-d55552f77cab")
-		)
-		(pin "2"
-			(uuid "1afb0cca-45e2-4ca6-b512-de53815a1efe")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "C72")
 					(unit 1)
 				)
 			)
@@ -26012,7 +25878,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 62.992 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -26710,7 +26576,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 60.96 417.83 0)
 			(hide yes)
 			(show_name no)
@@ -26825,7 +26691,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 62.23 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -27289,6 +27155,105 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 477.52 233.68 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7228ae57-607b-456b-b852-a2068cf2bbe3")
+		(property "Reference" "R39"
+			(at 471.424 232.664 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 482.6 232.664 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 477.52 235.458 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 477.52 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 477.52 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 486.664 232.664 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 467.36 232.664 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9ca78583-fcef-4770-af21-27e23ed98bc8")
+		)
+		(pin "1"
+			(uuid "72f02109-3231-46d2-9f41-92810f82d47d")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 261.62 43.18 0)
 		(mirror y)
 		(unit 1)
@@ -27322,7 +27287,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 263.398 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -27333,7 +27298,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 261.62 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -27465,6 +27430,184 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 472.44 215.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73ec2787-0d33-4752-bbb9-1ec297e0feaf")
+		(property "Reference" "#PWR0108"
+			(at 476.25 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 468.63 215.8999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 472.44 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 472.44 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 472.44 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3413097-bdbb-4b9a-aec6-48b1da04b2f6")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR0108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 477.52 226.06 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "74b61dbb-0272-4e0a-bca1-e9f344249f50")
+		(property "Reference" "R37"
+			(at 471.424 225.044 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 482.6 225.044 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 477.52 227.838 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 477.52 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 477.52 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 486.664 225.044 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 467.36 225.044 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "45275b30-c8aa-4516-a016-3ac76549e9f2")
+		)
+		(pin "1"
+			(uuid "d2d8cde1-0b5a-41aa-a7ed-f542ba7b33b2")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -27659,7 +27802,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 60.452 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -27752,7 +27895,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 64.77 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -27945,7 +28088,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 71.12 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -28296,7 +28439,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 63.5 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -28534,6 +28677,105 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 477.52 236.22 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "825ad6f7-4552-4b6f-a334-37e58faf74f5")
+		(property "Reference" "R40"
+			(at 471.424 235.204 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 482.6 235.204 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 477.52 237.998 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 477.52 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 477.52 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 486.664 235.204 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 467.36 235.204 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fcd5174b-9147-45bf-95bd-114ff6a44745")
+		)
+		(pin "1"
+			(uuid "437a8cb0-9970-48d9-b7b1-982dbcc05427")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "R40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 269.24 140.97 90)
 		(unit 1)
@@ -28644,7 +28886,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 499.11 93.218 90)
 			(hide yes)
 			(show_name no)
@@ -28655,7 +28897,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 499.11 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -28726,7 +28968,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 63.5 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -28920,7 +29162,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 88.9 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -29034,7 +29276,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 164.1348 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -29045,7 +29287,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 165.1 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -29369,7 +29611,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 269.24 56.1848 0)
 			(hide yes)
 			(show_name no)
@@ -29380,7 +29622,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 265.43 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -29471,7 +29713,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 60.96 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -29584,7 +29826,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 285.75 73.3552 0)
 			(hide yes)
 			(show_name no)
@@ -29595,7 +29837,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 281.94 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -29784,7 +30026,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 178.7652 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -29795,7 +30037,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -30200,7 +30442,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 264.4648 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -30211,7 +30453,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 265.43 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -30537,7 +30779,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 87.63 289.56 0)
 			(hide yes)
 			(show_name no)
@@ -30729,7 +30971,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 284.1752 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -30740,7 +30982,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 283.21 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -30830,7 +31072,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 211.1248 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -30841,7 +31083,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 212.09 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -31030,7 +31272,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 87.63 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -31145,7 +31387,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 274.0152 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -31156,7 +31398,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 273.05 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -31327,7 +31569,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 63.5 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -31617,7 +31859,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 73.66 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -31732,7 +31974,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 88.9 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -31926,7 +32168,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 61.722 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -32018,7 +32260,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 228.9048 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -32029,7 +32271,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 229.87 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -32277,7 +32519,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 87.63 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -32392,7 +32634,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 60.96 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -32664,7 +32906,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 60.96 364.49 0)
 			(hide yes)
 			(show_name no)
@@ -32779,7 +33021,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 62.23 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -32893,7 +33135,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 238.4552 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -32904,7 +33146,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 237.49 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -32995,7 +33237,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 71.12 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -33110,7 +33352,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 71.12 314.96 0)
 			(hide yes)
 			(show_name no)
@@ -33459,7 +33701,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 174.2948 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -33470,7 +33712,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 175.26 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -33795,7 +34037,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 241.808 252.73 90)
 			(hide yes)
 			(show_name no)
@@ -33806,7 +34048,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 240.03 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -33899,7 +34141,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 72.39 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -34467,7 +34709,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 230.632 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -34478,7 +34720,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 232.41 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -34648,7 +34890,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 61.722 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -34806,130 +35048,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Connector:microSD_PushPush")
-		(at 518.16 234.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d1956c11-7b79-46b0-9cf7-4816d463ef02")
-		(property "Reference" "J2"
-			(at 511.81 219.71 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "microSD"
-			(at 518.16 247.65 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Connector:microSD_External_Pin"
-			(at 518.16 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://cdn.sparkfun.com/assets/a/d/6/0/8/microSD_Datasheet_msd-1-a.pdf"
-			(at 518.16 252.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Micro SD socket External Pin"
-			(at 518.16 257.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "CONN-16110"
-			(at 518.16 255.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "63becbdf-e768-4b12-a1e5-add25c3b0d4c")
-		)
-		(pin "10"
-			(uuid "30a188c5-726c-456c-b3c2-32501543d8a9")
-		)
-		(pin "11"
-			(uuid "4ccfd612-92e4-43de-9644-fcb6b88156d0")
-		)
-		(pin "5"
-			(uuid "3c57c5f6-6ede-40cc-a9b5-ba4f61a739f9")
-		)
-		(pin "8"
-			(uuid "89a441f3-9134-4287-9387-0c2fb3be5ce3")
-		)
-		(pin "9"
-			(uuid "207a900e-368f-4661-8ed2-f1529dad5242")
-		)
-		(pin "3"
-			(uuid "7feb9c00-2bb7-4315-8eec-5f26a4034dd9")
-		)
-		(pin "2"
-			(uuid "49040953-ae31-49b3-936f-473ef758ccf7")
-		)
-		(pin "12"
-			(uuid "24b61641-df85-4086-910f-4844a22540ed")
-		)
-		(pin "4"
-			(uuid "5dbf4208-520e-4c3e-8e42-39d62d2c7a35")
-		)
-		(pin "6"
-			(uuid "2dc933d1-7026-43c1-a3e6-ac8485ed100c")
-		)
-		(pin "1"
-			(uuid "9fa3e790-9b99-4c1a-870b-7117f4a758fa")
-		)
-		(pin "13"
-			(uuid "c6f66281-3eea-4acf-a739-643913cd8d04")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 173.99 182.88 0)
 		(unit 1)
@@ -34962,7 +35080,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 174.9552 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -34973,7 +35091,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 173.99 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -35141,7 +35259,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 186.9948 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -35152,7 +35270,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 187.96 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -35243,7 +35361,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 187.6552 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -35254,7 +35372,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 186.69 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -35342,7 +35460,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 266.7 140.0048 0)
 			(hide yes)
 			(show_name no)
@@ -35353,7 +35471,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 262.89 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -35483,85 +35601,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "#PWR083")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 485.14 214.63 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d7826ada-8e6b-466a-ac28-ea2ab93d2d29")
-		(property "Reference" "#PWR094"
-			(at 478.79 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 481.33 214.6299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 485.14 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 485.14 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 485.14 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "65e801d8-37e9-4e41-8815-3df0a10417b2")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -35883,6 +35922,208 @@
 		)
 	)
 	(symbol
+		(lib_id "MSD-4-A:MSD-4-A")
+		(at 516.89 233.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "daa2e963-2c5b-44c5-90d2-59f3f2fee669")
+		(property "Reference" "J2"
+			(at 528.32 236.2199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MSD-4-A"
+			(at 528.32 238.7599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MSD-4-A:CUI_MSD-4-A"
+			(at 516.89 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/MSD-4-A_Same_Sky.pdf"
+			(at 516.89 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "Micro SD Card Connector, 9 Positions, Connector and Ejector, Push In, Auto Eject Out, Surface Mount, 1.8 mm Height Above Board, Gold Flash"
+			(at 516.89 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/MSD-4-A_Same_Sky.pdf"
+			(at 516.89 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 516.89 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "2.00mm"
+			(at 516.89 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "MSD-4-A"
+			(at 516.89 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.0"
+			(at 516.89 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/MSD-4-A/Same+Sky/view-part/"
+			(at 516.89 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 516.89 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "7"
+			(uuid "a9a01374-66bb-4b29-9280-c67dd2e2cd14")
+		)
+		(pin "G4"
+			(uuid "a4fd6ca3-d775-463f-9c0a-f1654e905d84")
+		)
+		(pin "G3"
+			(uuid "7ff3895a-98d8-45e1-b4d5-798ed5f6838c")
+		)
+		(pin "G2"
+			(uuid "db6699bd-8229-4cc7-b548-b30eac890778")
+		)
+		(pin "G1"
+			(uuid "20629695-1c23-4446-8e53-5a329550307b")
+		)
+		(pin "CD"
+			(uuid "5663da8b-c22d-4cea-a21b-e608a222b7b5")
+		)
+		(pin "8"
+			(uuid "115158ef-cdae-43af-90b1-6d30821c644e")
+		)
+		(pin "3"
+			(uuid "f9dfa6d8-1fc9-49fd-b863-bb9be67ffd48")
+		)
+		(pin "6"
+			(uuid "3054b867-4771-4c0f-9863-583171b02e2c")
+		)
+		(pin "5"
+			(uuid "845acc6a-b8c0-48b5-b97a-52adbcb52f69")
+		)
+		(pin "4"
+			(uuid "1be3266f-40d8-4d7a-9c04-6fef987bd22e")
+		)
+		(pin "2"
+			(uuid "57ea9bbc-6b82-4145-85a8-b649b31c5013")
+		)
+		(pin "1"
+			(uuid "f9676f96-6091-4ec2-b83d-12850e85c510")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_SparkFun-Capacitor:0.1uF_0402_16V_10%")
 		(at 63.5 123.19 0)
 		(unit 1)
@@ -35916,7 +36157,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 63.5 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -36109,7 +36350,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 62.23 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -36849,7 +37090,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 62.23 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -37119,7 +37360,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 248.92 52.3748 0)
 			(hide yes)
 			(show_name no)
@@ -37130,7 +37371,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 245.11 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -37220,7 +37461,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 179.07 205.232 90)
 			(hide yes)
 			(show_name no)
@@ -37231,7 +37472,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 179.07 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -37319,7 +37560,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 182.88 200.9648 0)
 			(hide yes)
 			(show_name no)
@@ -37330,7 +37571,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 179.07 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -37382,106 +37623,6 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 488.95 237.49 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e4cd2d2e-a1cc-4378-8d08-dafeb1f757e0")
-		(property "Reference" "R41"
-			(at 484.124 235.966 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 494.538 235.966 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 488.95 235.712 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 488.95 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 488.95 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 480.314 235.966 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 498.602 235.966 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a5bd6c98-5dfb-4065-8ea6-325f81f99257")
-		)
-		(pin "1"
-			(uuid "6279769b-b1c5-443e-ab6e-0b47ec497b81")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -37678,7 +37819,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 62.23 300.99 0)
 			(hide yes)
 			(show_name no)
@@ -37792,7 +37933,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 59.182 401.32 0)
 			(hide yes)
 			(show_name no)
@@ -38008,6 +38149,105 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 477.52 243.84 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eec138a8-b1a5-4a10-a8b1-d6c330c46bf5")
+		(property "Reference" "R42"
+			(at 471.424 242.824 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 482.6 242.824 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 477.52 245.618 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 477.52 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 477.52 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 486.664 242.824 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 467.36 242.824 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "14cf4835-9a97-4a1e-8897-566458e631a3")
+		)
+		(pin "1"
+			(uuid "80772c9c-2b00-4ee3-a7e9-85d2810971e2")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 80.01 224.79 0)
 		(unit 1)
@@ -38158,6 +38398,184 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 474.98 208.28 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3436b0b-ca28-40d9-82e1-eaf2f35077cc")
+		(property "Reference" "#PWR0109"
+			(at 468.63 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 471.17 208.2799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 474.98 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 474.98 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 474.98 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e097e4e1-b184-4ae9-a3c9-e6e23a9625f2")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 477.52 238.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3eebbfc-cbe5-426d-8341-1945a815da96")
+		(property "Reference" "R41"
+			(at 471.424 237.744 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 482.6 237.744 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 477.52 240.538 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 477.52 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 477.52 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 486.664 237.744 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 467.36 237.744 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "33c147e3-8846-4c61-a50d-7f4c955a4ce3")
+		)
+		(pin "1"
+			(uuid "0b214d16-66ee-4d81-bc72-6c4808dc987f")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -38351,7 +38769,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 248.92 63.8048 0)
 			(hide yes)
 			(show_name no)
@@ -38362,7 +38780,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
 			(at 245.11 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -38453,7 +38871,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 62.23 314.96 0)
 			(hide yes)
 			(show_name no)
@@ -38772,106 +39190,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 488.95 229.87 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ff3c4f7d-fbe8-4b0b-80d5-e632cb2d3939")
-		(property "Reference" "R39"
-			(at 484.124 228.346 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 494.538 228.346 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 488.95 228.092 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 488.95 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 488.95 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 480.314 228.346 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 498.602 228.346 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9397a0ef-2014-453d-95a6-0dbb7a536452")
-		)
-		(pin "1"
-			(uuid "8ffdc57d-8fce-4a09-949b-7dea8ede45d7")
-		)
-		(instances
-			(project "DAQv4-26-27"
-				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
-					(reference "R39")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_SparkFun-Capacitor:0.1uF_0402_16V_10%")
 		(at 86.36 327.66 0)
 		(unit 1)
@@ -38905,7 +39223,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 86.36 339.09 0)
 			(hide yes)
 			(show_name no)
