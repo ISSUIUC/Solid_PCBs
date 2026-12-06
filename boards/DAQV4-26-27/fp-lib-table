@@ -8,4 +8,5 @@
 	(lib (name "Wuerth_TerminalBlock_01x03") (type "KiCad") (uri "../../libs/footprints/691137710003.pretty") (options "") (descr ""))
 	(lib (name "Phoenix_Contact_TerminalBlock_01x04") (type "KiCad") (uri "../../libs/footprints/PHOENIX_1935187.pretty") (options "") (descr ""))
 	(lib (name "CNC_Tech_3220-10-0300-00") (type "KiCad") (uri "../../libs/footprints/3220-10-0300-00.pretty") (options "") (descr ""))
+	(lib (name "RRS090P03HZGTB") (type "KiCad") (uri "../../libs/footprints/RRS090P03HZGTB.pretty") (options "") (descr ""))
 )

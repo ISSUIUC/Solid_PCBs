@@ -8,4 +8,5 @@
 	(lib (name "Wuerth_TerminalBlock_01x03") (type "KiCad") (uri "../../libs/symbols/691137710003.kicad_sym") (options "") (descr ""))
 	(lib (name "Phoenix_Contact_TerminalBlock_01x04") (type "KiCad") (uri "../../libs/symbols/1935187.kicad_sym") (options "") (descr ""))
 	(lib (name "CNC_Tech_3220-10-0300-00") (type "KiCad") (uri "../../libs/symbols/3220-10-0300-00.kicad_sym") (options "") (descr ""))
+	(lib (name "RRS090P03HZGTB") (type "KiCad") (uri "../../libs/symbols/RRS090P03HZGTB.kicad_sym") (options "") (descr ""))
 )
