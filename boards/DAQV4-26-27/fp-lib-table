@@ -4,4 +4,8 @@
 	(lib (name "ADS7066IRTER") (type "KiCad") (uri "../../libs/footprints/ADS7066IRTER.pretty") (options "") (descr ""))
 	(lib (name "TPS55340RTER") (type "KiCad") (uri "../../libs/footprints/TPS55340RTER.pretty") (options "") (descr ""))
 	(lib (name "MSD-4-A") (type "KiCad") (uri "../../libs/footprints/MSD-4-A.pretty") (options "") (descr ""))
+	(lib (name "Wuerth_TerminalBlock_01x02") (type "KiCad") (uri "../../libs/footprints/691137710002.pretty") (options "") (descr ""))
+	(lib (name "Wuerth_TerminalBlock_01x03") (type "KiCad") (uri "../../libs/footprints/691137710003.pretty") (options "") (descr ""))
+	(lib (name "Phoenix_Contact_TerminalBlock_01x04") (type "KiCad") (uri "../../libs/footprints/PHOENIX_1935187.pretty") (options "") (descr ""))
+	(lib (name "CNC_Tech_3220-10-0300-00") (type "KiCad") (uri "../../libs/footprints/3220-10-0300-00.pretty") (options "") (descr ""))
 )

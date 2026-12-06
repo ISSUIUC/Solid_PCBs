@@ -4,4 +4,8 @@
 	(lib (name "ADS7066IRTER") (type "KiCad") (uri "../../libs/symbols/ADS7066IRTER.kicad_sym") (options "") (descr ""))
 	(lib (name "TPS55340RTER") (type "KiCad") (uri "../../libs/symbols/TPS55340RTER.kicad_sym") (options "") (descr ""))
 	(lib (name "MSD-4-A") (type "KiCad") (uri "../../libs/symbols/MSD-4-A.kicad_sym") (options "") (descr ""))
+	(lib (name "Wuerth_TerminalBlock_01x02") (type "KiCad") (uri "../../libs/symbols/691137710002.kicad_sym") (options "") (descr ""))
+	(lib (name "Wuerth_TerminalBlock_01x03") (type "KiCad") (uri "../../libs/symbols/691137710003.kicad_sym") (options "") (descr ""))
+	(lib (name "Phoenix_Contact_TerminalBlock_01x04") (type "KiCad") (uri "../../libs/symbols/1935187.kicad_sym") (options "") (descr ""))
+	(lib (name "CNC_Tech_3220-10-0300-00") (type "KiCad") (uri "../../libs/symbols/3220-10-0300-00.kicad_sym") (options "") (descr ""))
 )
