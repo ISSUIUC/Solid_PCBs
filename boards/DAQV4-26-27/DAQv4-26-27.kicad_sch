@@ -12199,6 +12199,18 @@
 		(uuid "0f0c3693-5750-4de2-850d-425b6be79589")
 	)
 	(no_connect
+		(at 347.98 148.59)
+		(uuid "39ab99d0-db8b-4c2d-bf0f-45d07fbbf119")
+	)
+	(no_connect
+		(at 347.98 151.13)
+		(uuid "48e5b0cc-98ae-45f9-a150-ed01538103ed")
+	)
+	(no_connect
+		(at 347.98 168.91)
+		(uuid "4a0b01da-3c92-451b-926a-8a984e41d0cc")
+	)
+	(no_connect
 		(at 243.84 130.81)
 		(uuid "4ea67d06-cdaf-4887-8af9-4e25c81effeb")
 	)
@@ -12207,8 +12219,32 @@
 		(uuid "79e468bb-075e-419e-9e83-a23a3e1a7c14")
 	)
 	(no_connect
+		(at 347.98 146.05)
+		(uuid "8001d3b7-4d19-4c22-a192-ba2f014fd56d")
+	)
+	(no_connect
 		(at 271.78 92.71)
 		(uuid "83b2fbbc-521a-472c-93c7-e2dca013382b")
+	)
+	(no_connect
+		(at 347.98 64.77)
+		(uuid "891110cb-8f86-403b-a952-39cbff38b1f3")
+	)
+	(no_connect
+		(at 347.98 158.75)
+		(uuid "8c80f08c-1089-41ee-b5bc-b6d2e07e6bcf")
+	)
+	(no_connect
+		(at 347.98 166.37)
+		(uuid "a6302f62-5f31-4c5e-9ba5-098a41aee096")
+	)
+	(no_connect
+		(at 347.98 161.29)
+		(uuid "b6eb556b-6b07-4191-b24a-b03251f72d88")
+	)
+	(no_connect
+		(at 347.98 156.21)
+		(uuid "ba822d68-4e3b-4a87-a781-5531462565d5")
 	)
 	(no_connect
 		(at 254 130.81)
@@ -12221,6 +12257,22 @@
 	(no_connect
 		(at 236.22 90.17)
 		(uuid "db0d485e-506a-43e4-8275-230d40721c91")
+	)
+	(no_connect
+		(at 347.98 67.31)
+		(uuid "dd57f53f-834a-43d5-be67-813e76d8ffea")
+	)
+	(no_connect
+		(at 347.98 57.15)
+		(uuid "e29b203d-30ab-4fe0-ba12-4a1f93a69478")
+	)
+	(no_connect
+		(at 347.98 153.67)
+		(uuid "ef630a21-1098-47e0-a232-f25be3610e52")
+	)
+	(no_connect
+		(at 347.98 163.83)
+		(uuid "f996ce60-59d0-4a11-8115-94119a6e938e")
 	)
 	(no_connect
 		(at 236.22 102.87)
@@ -13682,6 +13734,16 @@
 	)
 	(wire
 		(pts
+			(xy 326.39 52.07) (xy 328.93 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b64053f-3e85-48b2-ac0b-37c0050ca1cf")
+	)
+	(wire
+		(pts
 			(xy 217.17 217.17) (xy 217.17 209.55)
 		)
 		(stroke
@@ -14219,6 +14281,16 @@
 			(type default)
 		)
 		(uuid "7dcbd657-4e77-43b6-93e1-f283e0b43ca3")
+	)
+	(wire
+		(pts
+			(xy 336.55 52.07) (xy 347.98 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e210fb6-05b6-43d8-8338-29ccd5d25c67")
 	)
 	(wire
 		(pts
@@ -29101,6 +29173,106 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 332.74 52.07 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7819a7b0-82e7-4edd-b757-bdaba5095e0e")
+		(property "Reference" "R17"
+			(at 328.422 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 337.566 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 332.74 50.292 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 332.74 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 332.74 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 324.358 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "5%"
+			(at 341.122 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ec1fe950-3eed-4fd7-9076-f8041187d8d1")
+		)
+		(pin "1"
+			(uuid "291d6924-59e8-4ccb-8ee7-7fa265287226")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_SparkFun-Capacitor:0.1uF_0402_16V_10%")
 		(at 71.12 200.66 0)
 		(unit 1)
@@ -31102,6 +31274,84 @@
 			(project "DAQv4-26-27"
 				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
 					(reference "C67")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 326.39 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "96f0567d-71e4-43c2-beaf-de10164f2275")
+		(property "Reference" "#PWR0110"
+			(at 326.39 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 326.39 55.88 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 326.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 326.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 326.39 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d2154d1e-e217-476a-87bc-c94a153ae090")
+		)
+		(instances
+			(project "DAQv4-26-27"
+				(path "/cbe418a7-f727-405b-87dd-9a1de7bc4b30"
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
